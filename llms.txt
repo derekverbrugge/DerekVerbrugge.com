@@ -9,4 +9,6 @@
 - [DerekVerbrugge.com Porfolio](https://derekverbrugge.com/portfolio.html)
 - [DerekVerbrugge.com Interior Painting](https://derekverbrugge.com/software-and-digital-assets.html)
 
+- [Amazon Storefront](https://derekverbrugge.com/#amazon-storefront): Product recommendations and curated Amazon collections; affiliate disclosure included.
+
 [Full text](https://derekverbrugge.com/llms-full.txt)

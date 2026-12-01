@@ -129,18 +129,25 @@ If you'd rather contribute cryptocurrency, scan the QR code
 for your preferred currency or copy its wallet address.
 Bitcoin
 bc1qtwdys309ad5k55xx7cf6dr2y28nlp89ztk23hq
+Copy Address
 Ethereum
 0x302601A213a98A7b643a1CC5Fa56fD6cbB6F91dC
+Copy Address
 Bitcoin Cash
 bitcoincash:qqfysq5727kcfkpr4d2fzjd3x9vsy9tdj570u57kd7
+Copy Address
 Dash
 XhFqDxWkBdWPJM1cAXAq177m7y2UwtSAad
+Copy Address
 Litecoin
 ltc1qcuhk54rzknh3c5h256r2e79xtunva4nk4puujc
+Copy Address
 Zcash
 u1usvdmm8kutr2yffe6m5753uc4exrl4pu0m9c8gj97y07wf7ctr0z98gg4snrnfz6p9mnyjjs9s466wq60jknmw4ef50qkh5hh5gvahdk
+Copy Address
 Monero
 42iCB7gkN8Ffruqqx8ATdf3jrvxFKmkUQ4KY9cLmRWczRVMDQRQq3yyDbUnv4XQfDSdmSueVHjqtQ9jKpRYoRHYpSadUzfu
+Copy Address
 Can't
 donate?
 Sharing the campaign can be just as valuable. A link sent to
@@ -149,6 +156,10 @@ Share the campaign:
 https://gofund.me/af2b3ce30
 Copy GoFundMe Link
 Open Campaign ↗
+Amazon Storefront
+Explore my product recommendations and curated collections on Amazon.
+Visit My Amazon Storefront ↗
+As an Amazon Associate I earn from qualifying purchases.
 Help me
 move forward.
 If you're able to contribute, thank you. If you can share
@@ -281,10 +292,9 @@ what you need help building.
 Discuss a Project
 Hire Me on Upwork ↗
 Connect on LinkedIn ↗
-
 Amazon Storefront
 Explore my product recommendations and curated collections on Amazon.
-Visit My Amazon Storefront: https://a.co/d/0g5sfK2l
+Visit My Amazon Storefront ↗
 As an Amazon Associate I earn from qualifying purchases.
 
 ## DerekVerbrugge.com Interior Painting

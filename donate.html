@@ -1075,9 +1075,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <script>
     function donationEvent(event, params = {}) {
       window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({event, ...params});
+      window.dataLayer.push({event, payment_method: null, interaction_type: null, placement: null, ...params});
     }
-    donationEvent("donation_page_view");
+    donationEvent("donation_page_view", {placement: "donate"});
     const paymentHosts = {"gofund.me":"gofundme","account.venmo.com":"venmo","cash.app":"cash_app","app.chime.com":"chime"};
     document.addEventListener("click", async (e) => {
       const link = e.target.closest("a[href]");
@@ -1095,15 +1095,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         const currency = card.querySelector("h3").textContent.trim();
         try {
           await navigator.clipboard.writeText(card.querySelector("code").textContent.trim());
-          donationEvent("crypto_address_copy", {payment_method: currency, interaction_type: "copy"});
+          donationEvent("crypto_address_copy", {payment_method: currency, interaction_type: "copy", placement: "crypto"});
           button.textContent = "Address Copied";
           setTimeout(() => {button.textContent = "Copy Address";}, 1800);
         } catch {
+          donationEvent("crypto_address_copy", {payment_method: currency, interaction_type: "manual_copy_prompt", placement: "crypto"});
           window.prompt("Copy this wallet address:", card.querySelector("code").textContent.trim());
         }
       }
       if (e.target.matches("#crypto .crypto-card img")) {
-        donationEvent("crypto_qr_click", {payment_method: e.target.closest(".crypto-card").querySelector("h3").textContent.trim(), interaction_type: "qr_image"});
+        donationEvent("crypto_qr_click", {payment_method: e.target.closest(".crypto-card").querySelector("h3").textContent.trim(), interaction_type: "qr_image", placement: "crypto"});
       }
     });
 
@@ -1119,7 +1120,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     async function copyFundraiserLink(button) {
       try {
         await navigator.clipboard.writeText(shareUrl);
-        donationEvent("donation_share", {interaction_type: "copy", placement: button.id});
+        donationEvent("donation_share", {payment_method: "gofundme", interaction_type: "copy", placement: button.id});
 
         const originalText = button.textContent;
         button.textContent = "Link Copied ✓";
@@ -1128,6 +1129,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           button.textContent = originalText;
         }, 1800);
       } catch {
+        donationEvent("donation_share", {payment_method: "gofundme", interaction_type: "manual_copy_prompt", placement: button.id});
         window.prompt("Copy this GoFundMe link:", shareUrl);
       }
     }

@@ -199,8 +199,10 @@ A distinct campaign template exploring campaign typography, message hierarchy, a
 HTML · CSS · JavaScript Open template Source code Explore my Figma designs
 Digital artwork & liveries
 Aircraft liveries and replica motorsport graphics, reproduced with attention to visual detail. Images come from my existing digital artwork portfolio.
-Helvetic Airways
-FlightGear aircraft livery
+Railway graphic design
+OnTheWrongTrack.com
+Original locomotive liveries and railway graphics showcased through a responsive website with a searchable Creators Club design gallery.
+Visit website Explore designs
 Fuji Dream Airlines — blue
 FlightGear aircraft livery
 Fuji Dream Airlines — red
@@ -251,13 +253,10 @@ Web development portfolio
 Graphic
 design.
 Visual identities, digital interfaces, and carefully researched livery designs. My work combines disciplined visual composition with an eye for technical detail.
-Helvetic Airways
-FlightGear aircraft livery
-To Tip Lancia 037
-Forza replica livery
-Visual identity & UI
-Gold Smith
-Campaign website concept with a cohesive visual system.
+Railway graphic design
+OnTheWrongTrack.com
+Original locomotive liveries and railway graphics showcased through a responsive website with a searchable Creators Club design gallery.
+Visit website Explore designs
 Graphic design portfolio View my Figma work
 More expertise.
 Explore the other areas where I combine creative and technical thinking.

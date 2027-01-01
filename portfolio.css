@@ -94,3 +94,12 @@ a.specialty:hover{border-color:var(--orange)}
 .contact .btn.primary{background:#fff!important;color:#174d38!important;border-color:#fff}
 .contact .btn:not(.primary){color:#fff;border-color:#fff}
 .contact .copy{color:#d8e6dc}
+
+/* Featured railway design website: desktop and mobile views, full-width on the homepage. */
+.graphic-feature{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:stretch;margin-bottom:24px}
+.graphic-feature .project-preview{display:flex;align-items:center;border-bottom:0;border-right:1px solid var(--line)}
+.graphic-feature .preview-desktop iframe{width:200%;height:200%;transform:scale(.5)}
+.graphic-feature .feature-copy{justify-content:center;padding:clamp(20px,3.3vw,38px)}
+.graphic-feature .feature-copy h3{font-size:clamp(1.5rem,3vw,2.05rem)}
+.graphic-feature .feature-copy>.project-links{margin-top:12px}
+@media(max-width:690px){.graphic-feature{grid-template-columns:1fr}.graphic-feature .project-preview{border-right:0;border-bottom:1px solid var(--line)}.graphic-feature .preview-desktop iframe{width:360%;height:360%;transform:scale(.27777778)}.graphic-feature .feature-copy{padding:20px}}

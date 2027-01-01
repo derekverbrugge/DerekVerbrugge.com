@@ -172,10 +172,10 @@ Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
 HTML · CSS · JavaScript · Schema.org Visit website
-Business website
-SiteGauge.net
-A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
-HTML · CSS · JavaScript · Google Apps Script Visit website
+Local service website
+Derek's Detailing
+A responsive automotive detailing website with custom branding, a service and pricing menu, and an interactive estimate calculator.
+HTML · CSS · JavaScript Visit website
 Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
@@ -188,10 +188,10 @@ Campaign website
 Derek4NH
 A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
 HTML · CSS · JavaScript Visit website
-Local service website
-Derek's Detailing
-A responsive automotive detailing website with custom branding, a service and pricing menu, and an interactive estimate calculator.
-HTML · CSS · JavaScript Visit website
+Business website
+SiteGauge.net
+A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
+HTML · CSS · JavaScript · Google Apps Script Visit website
 More work
 Design & marketing
 Visual identity, digital design, effective messaging, campaign strategy, and measurement work together to connect creative work with business objectives.
@@ -385,10 +385,10 @@ Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
 HTML · CSS · JavaScript · Schema.org Visit website Source code
-Business website
-SiteGauge.net
-A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
-HTML · CSS · JavaScript · Google Apps Script Visit website Source code
+Local service website
+Derek's Detailing
+A responsive automotive detailing website with custom branding, a service and pricing menu, and an interactive estimate calculator.
+HTML · CSS · JavaScript Visit website Source code
 Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
@@ -401,7 +401,7 @@ Campaign website
 Derek4NH
 A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
 HTML · CSS · JavaScript Visit website
-Local service website
-Derek's Detailing
-A responsive automotive detailing website with custom branding, a service and pricing menu, and an interactive estimate calculator.
-HTML · CSS · JavaScript Visit website Source code
+Business website
+SiteGauge.net
+A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
+HTML · CSS · JavaScript · Google Apps Script Visit website Source code

@@ -171,7 +171,6 @@ Responsive web development, visual design, search visibility, and campaign strat
 Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
-Portfolio preview: current forest green, burgundy and ivory design, Cinzel lettering, and original photography rendered at desktop and mobile sizes.
 HTML · CSS · JavaScript · Schema.org Visit website
 Business website
 SiteGauge.net
@@ -199,9 +198,9 @@ Clear messaging, landing pages, digital content, and calls to action built aroun
 Analytics & measurement
 Google Analytics, campaign measurement, and practical reporting.
 Certifications
-Google Analytics Certification — Google Skillshop. View credential: https://skillshop.credential.net/1bf41192-917d-4a84-8eca-b84b97d0695c
-Google Ads Search Certification — Google Skillshop. View credential: https://skillshop.credential.net/bf880c37-88a3-48e8-8658-a7ad3b3702ab
-Digital Marketing Certification — HubSpot Academy. View certificate: https://hubspot-credentials-na1.s3.amazonaws.com/prod/certificates/user/c2bdc903413a43278dfb9983b41f6852.png
+Google Skillshop Google Analytics Certification View credential
+Google Skillshop Google Ads Search Certification View credential
+HubSpot Academy Digital Marketing Certification View certificate
 More expertise.
 Explore the other areas where I combine creative and technical thinking.
 Software development
@@ -377,7 +376,6 @@ Desktop and mobile previews are static, non-interactive renders of the original 
 Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
-Portfolio preview: current forest green, burgundy and ivory design, Cinzel lettering, and original photography rendered at desktop and mobile sizes.
 HTML · CSS · JavaScript · Schema.org Visit website Source code
 Business website
 SiteGauge.net

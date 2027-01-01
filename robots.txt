@@ -1,4 +1,3 @@
-# Portfolio previews use noindex metadata; allow crawlers to see it.
 User-agent: *
 Allow: /
 Disallow: /header.html

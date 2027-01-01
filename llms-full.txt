@@ -228,9 +228,9 @@ experiences that help communicate ideas clearly.
 My work combines responsive web development, graphic design, marketing strategy, and technical research.
 View My Work
 Start a Project
-Selected
-web work.
-Explore responsive websites, interactive landing pages, reusable templates, and technical implementations. Preview the actual designs and explore the projects in detail.
+Web development,
+design & marketing.
+Responsive web development, visual design, search visibility, and campaign strategy come together in my work. Explore original website projects and the creative and marketing expertise behind them.
 Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
@@ -249,17 +249,25 @@ A concept campaign website demonstrating visual identity, purposeful calls to ac
 HTML · CSS · JavaScript View project
 More work
 Web development portfolio
-Graphic
-design.
-Visual identities, digital interfaces, and carefully researched livery designs. My work combines disciplined visual composition with an eye for technical detail.
+Graphic design
+Visual identities, digital interfaces, and carefully researched liveries. My work combines disciplined visual composition with technical detail.
 Railway graphic design
 OnTheWrongTrack.com
 Original locomotive liveries and railway graphics showcased through a responsive website with a searchable Creators Club design gallery. Visit website Explore designs
 Graphic design portfolio View my Figma work
+Digital marketing
+Clear messaging, targeted campaigns, search visibility, and practical measurement help connect design and development to business objectives.
+Search visibility
+SEO-friendly architecture, metadata, structured data, sitemap and robots configuration.
+Campaign strategy
+Clear messaging, landing pages, digital content, and calls to action built around audience needs.
+Analytics & measurement
+Google Analytics, campaign measurement, and practical reporting.
+Certifications
+Google Analytics (GA4), Google Ads, and HubSpot Digital Marketing.
+Digital marketing portfolio
 More expertise.
 Explore the other areas where I combine creative and technical thinking.
-Digital marketing
-SEO, analytics, campaign strategy and reputation management.
 Software development
 Programming, automation, testing and open-source projects.
 Fine art

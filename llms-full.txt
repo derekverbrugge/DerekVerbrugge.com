@@ -180,10 +180,6 @@ Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
 HTML · CSS · JavaScript Open template
-Campaign website template
-Gold Smith
-A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
-HTML · CSS · JavaScript Open template
 Campaign website
 Derek4NH
 A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
@@ -392,10 +388,6 @@ HTML · CSS · JavaScript Visit website Source code
 Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
-HTML · CSS · JavaScript Open template Source code
-Campaign website template
-Gold Smith
-A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
 HTML · CSS · JavaScript Open template Source code
 Campaign website
 Derek4NH

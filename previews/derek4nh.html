@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derek4NH | Portfolio preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://derekverbrugge.com https://www.derekverbrugge.com https://www.derek4nh.com data:; form-action 'none'; base-uri 'none'">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Montserrat:wght@700&amp;display=swap">
+<style>
+:root {
+  --navy: #0a1428;
+  --deep: #0f1f3d;
+  --green: #39ff8e;
+  --green-dark: #00cc66;
+  --text: #f0f4f8;
+  --muted: #a3b8cc;
+  --line: #1e2e4a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--navy);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+.section-title,
+.logo {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+.container {
+  width: min(1200px, calc(100% - 4rem));
+  margin-inline: auto;
+}
+
+/* =========================
+   Header
+   ========================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--navy);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 0;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+}
+
+.logo {
+  color: var(--text);
+  font-size: 2.15rem;
+  line-height: 1.05;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+.subtitle {
+  margin-left: 3px;
+  color: var(--green);
+  font-size: 0.73rem;
+  font-weight: 600;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+}
+
+/* Navigation */
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav a {
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: var(--green);
+}
+
+/* Donate button */
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.nav .btn {
+  padding: 10px 26px;
+  font-size: 1.05rem;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  color: var(--navy) !important;
+  background: var(--green);
+}
+
+.btn-primary:hover {
+  color: var(--navy) !important;
+  background: var(--green-dark);
+  transform: translateY(-2px);
+}
+
+/* Mobile menu button */
+
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  padding: 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--deep);
+  cursor: pointer;
+}
+
+.menu-toggle span:not(.sr-only) {
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin: 5px 0;
+  background: var(--text);
+}
+
+/* Screen-reader-only text */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* =========================
+   Hero
+   ========================= */
+
+.hero {
+  padding: 160px 0 100px;
+  text-align: center;
+  background:
+    linear-gradient(
+      rgba(10, 20, 40, 0.85),
+      rgba(10, 20, 40, 0.9)
+    ),
+    url("https://www.derek4nh.com/Derek4NHBackground.png") center / cover no-repeat;
+}
+
+.hero h1 {
+  margin-bottom: 1rem;
+  font-size: 4.5rem;
+  line-height: 1.05;
+}
+
+/* =========================
+   Sections
+   ========================= */
+
+.section {
+  padding: 5rem 0;
+}
+
+.section-title {
+  margin-bottom: 3rem;
+  color: var(--green);
+  font-size: 2.75rem;
+  text-align: center;
+}
+
+.section-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.section-title a:hover {
+  color: var(--green-dark);
+}
+
+/* =========================
+   Cards
+   ========================= */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(320px, 1fr)
+  );
+  gap: 2rem;
+}
+
+.card {
+  padding: 2.25rem;
+  background: var(--deep);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  margin: 1.25rem 0 1rem;
+  color: var(--green);
+  font-size: 1.35rem;
+}
+
+/* =========================
+   Footer
+   ========================= */
+
+.site-footer {
+  padding: 4rem 0 2rem;
+  text-align: center;
+  background: var(--deep);
+  border-top: 1px solid var(--line);
+}
+
+.site-footer .logo {
+  font-size: 1.75rem;
+}
+
+.footer-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer-links a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--green);
+}
+
+.copyright,
+.disclaimer {
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+/* =========================
+   Mailchimp
+   ========================= */
+
+#mc_embed_signup {
+  background-color: transparent !important;
+}
+
+#mc-embedded-subscribe-form input.button {
+  color: var(--navy) !important;
+  background: var(--green);
+}
+
+#mc-embedded-subscribe-form input.button:hover {
+  color: var(--navy) !important;
+  background: var(--green-dark);
+  transform: translateY(-2px);
+}
+
+/* =========================
+   Mobile
+   ========================= */
+
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 2rem, 1200px);
+  }
+
+  .header-inner {
+    min-height: 72px;
+    padding: 1rem 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    right: 1rem;
+    left: 1rem;
+
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+
+    padding: 0.75rem;
+
+    background: var(--deep);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+
+  .nav.is-open {
+    display: flex;
+  }
+
+  .nav a {
+    padding: 0.8rem;
+    font-size: 1.05rem;
+    text-align: center;
+  }
+
+  .nav .btn {
+    align-self: stretch;
+  }
+
+  .logo-container {
+    align-items: flex-start;
+  }
+
+  .logo {
+    font-size: 1.95rem;
+  }
+
+  .subtitle {
+    margin-left: 0;
+    font-size: 0.68rem;
+  }
+
+  .hero {
+    padding: 120px 0 80px;
+  }
+
+  .hero h1 {
+    font-size: 3.2rem;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+
+  .section-title {
+    font-size: 2.25rem;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
+
+/* =========================
+   Small phones
+   ========================= */
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 100px 0 60px;
+  }
+
+  .hero h1 {
+    font-size: 2.7rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .logo {
+    font-size: 1.75rem;
+  }
+
+  .subtitle {
+    font-size: 0.62rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* =========================
+   Reduced motion
+   ========================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
+
+/* Consistent hero background framing across all pages and viewport sizes. */
+.hero{background-image:linear-gradient(rgba(10,20,40,.85),rgba(10,20,40,.9)),url("https://www.derek4nh.com/Derek4NHBackground.png");background-repeat:no-repeat;background-position:center center;background-size:cover;}
+@media(max-width:768px){.hero{background-position:center center;background-size:cover}}
+
+/* Match the locomotive's visual scale and framing across all page heroes.
+   Fixed image height prevents each section's different height from zooming the photo. */
+.hero{background-color:var(--deep);background-size:auto 760px;background-position:center top;background-repeat:no-repeat}
+@media(max-width:768px){.hero{background-size:auto 570px;background-position:center top}}
+@media(max-width:480px){.hero{background-size:auto 570px;background-position:center top}}
+
+/* Shared hero fade: same locomotive framing and fully opaque bottom on every page. */
+.hero { position:relative; isolation:isolate; overflow:hidden; background-color:var(--navy); background-image:linear-gradient(rgba(10,20,40,.85),rgba(10,20,40,.9)),url("https://www.derek4nh.com/Derek4NHBackground.png"); background-position:center top,center top; background-size:100% 100%,auto 760px; background-repeat:no-repeat; }
+.hero::before { content:""; position:absolute; inset:0; z-index:0; pointer-events:none; background:linear-gradient(to bottom,transparent 48%,rgba(10,20,40,.42) 72%,var(--navy) 100%); }
+.hero > .container { position:relative; z-index:1; }
+@media(max-width:768px){.hero{background-size:100% 100%,auto 570px}}
+@media(max-width:480px){.hero{background-size:100% 100%,auto 570px}}
+
+/* Final foreground fade guarantees the hero ends in the same dark navy as the page. */
+.hero::after { content:""; position:absolute; inset:0; z-index:2; pointer-events:none; background:linear-gradient(to bottom,transparent 76%,rgba(10,20,40,.55) 90%,#0a1428 100%); }
+
+/* Match mobile bottom overscroll to the footer without adding scrollable space. */
+html { background-color: var(--deep); }
+.site-footer { padding-bottom: 2rem; }
+
+/* Unified accessible green buttons with white text. */
+:root { --button-green:#168449; --button-green-hover:#106b3a; }
+.btn-primary, .btn-primary:hover, #mc-embedded-subscribe-form input.button, #mc-embedded-subscribe-form input.button:hover { color:#fff !important; }
+.btn-primary, #mc-embedded-subscribe-form input.button { background:var(--button-green); }
+.btn-primary:hover, #mc-embedded-subscribe-form input.button:hover { background:var(--button-green-hover); }
+
+/* Keep the donation buttons fully opaque above the decorative hero fade. */
+.hero .donation-options { position:relative; z-index:3; }
+
+/* Consistent, narrower issue cards across the homepage and issues page. */
+.homepage-issues-grid { max-width: 600px !important; margin-inline: auto; }
+.issues-page-grid { max-width: 900px; margin-inline: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.homepage-issues-grid > .card, .issues-page-grid > .card { min-height: 220px; box-sizing: border-box; }
+@media (max-width: 768px) {
+  .homepage-issues-grid, .issues-page-grid { width: min(100%, 520px); max-width: 520px !important; margin-inline: auto; grid-template-columns: minmax(0, 1fr); }
+  .homepage-issues-grid > .card, .issues-page-grid > .card { min-height: 200px; }
+}
+
+/* Soft gray newsletter email text field instead of stark white. */
+#mc_embed_signup #mce-EMAIL { background-color:#82939f !important; color:#172033 !important; border-color:#667986 !important; }
+#mc_embed_signup #mce-EMAIL:focus { background-color:#99aab8 !important; }
+
+/* Align homepage issue-card width with the portrait torso rather than the full content column. */
+.homepage-issues-grid { width: min(100%, 600px) !important; max-width: 600px !important; margin-inline: auto; }
+@media (max-width: 768px) { .homepage-issues-grid { width: min(100%, 600px) !important; max-width: 600px !important; } }
+
+/* Donation buttons and their parent stacking context must sit above both hero gradient overlays. */
+.donate-hero > .container { position: relative; z-index: 4; }
+.donate-hero .donation-options, .donate-hero .donation-options > a { position: relative; z-index: 5; opacity: 1; }
+
+/* Campaign social links */
+.social-links { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:1rem; }
+.social-link { display:inline-flex; align-items:center; gap:.6rem; padding:.75rem 1rem; border:1px solid var(--line); border-radius:8px; color:#fff; text-decoration:none; font-weight:600; transition:background .2s,border-color .2s; }
+.social-link:hover,.social-link:focus-visible { background:var(--button-green); border-color:var(--green); }
+.social-link svg { width:24px; height:24px; fill:currentColor; flex-shrink:0; }
+.footer-social-links { justify-content:flex-start; gap:.6rem; }
+.footer-social-links .social-link { padding:.5rem .65rem; font-size:.85rem; }
+.footer-social-links .social-link svg { width:20px; height:20px; }
+@media(max-width:768px) { .footer-social-links { justify-content:center; } }
+
+
+/* Issue-card citations and reference list */
+.issue-citations { margin: 0.65rem 0 0; font-size: 0.85rem; line-height: 1.6; }
+.issue-citations sup { margin-right: 0.25rem; font-size: 0.9em; }
+.issue-citations a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
+.issue-references { margin-top: 2.5rem; overflow-wrap: anywhere; }
+.issue-references h2 { margin-bottom: 0.6rem; }
+.issue-references > p { margin-bottom: 1rem; }
+.issue-references ol { padding-left: 1.75rem; font-size: 0.9rem; line-height: 1.6; }
+.issue-references li { margin-bottom: 0.4rem; scroll-margin-top: 5rem; }
+.issue-references li:target { outline: 2px solid var(--green); outline-offset: 3px; }
+.issue-references a { color: var(--green); text-decoration: underline; text-underline-offset: 2px; }
+
+
+/* Dedicated issue pages and accessible issue-card links */
+.issue-card-title-link { color: inherit; text-decoration: none; }
+.issue-card-title-link:hover, .issue-card-title-link:focus-visible { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.issue-detail { max-width: 850px; margin-inline: auto; }
+.issue-detail > p:first-child { margin-bottom: 1.25rem; }
+.issue-detail-card { margin: 0; }
+.issue-detail-card h2 { margin-bottom: 1rem; }
+.issue-detail-back { margin-top: 2rem; }
+.issue-detail a:not(.btn) { text-underline-offset: 3px; }
+
+/* Issue detail navigation between policy and references */
+.issue-detail-navigation { margin-top: 1.5rem; text-align: center; }
+.issue-detail-navigation .btn { max-width: 440px; box-sizing: border-box; }
+
+
+/* Site-wide preference: links never display text underlines */
+a, a:link, a:visited, a:hover, a:focus, a:focus-visible, a:active,
+.issue-card-title-link:hover, .issue-card-title-link:focus-visible,
+.issue-citations a, .issue-references a, .issue-detail a:not(.btn) {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+}
+
+/* Green headings on individual issue detail cards */
+.issue-detail-card h2 { color: var(--green); }
+
+/* Independent-height masonry-style issue cards; no stretched neighboring cards */
+.issues-page-grid {
+  display: block !important;
+  columns: 2;
+  column-gap: 1.25rem;
+}
+.issues-page-grid > .card {
+  display: inline-block;
+  vertical-align: top;
+  width: 100%;
+  min-height: 0 !important;
+  height: auto !important;
+  margin: 0 0 1.25rem;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+}
+@media (max-width: 390px) {
+  .issues-page-grid { columns: 1; }
+}
+
+/* Single-column issue cards on mobile, retaining independent heights */
+@media (max-width: 768px) {
+  .issues-page-grid { columns: 1 !important; }
+}
+
+/* Force a true single-column stack on phones and tablets */
+@media screen and (max-width: 768px) {
+  .issues-page-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    column-count: 1 !important;
+    columns: auto !important;
+    width: min(100%, 520px) !important;
+    gap: 1.25rem !important;
+  }
+  .issues-page-grid > .card {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    box-sizing: border-box;
+  }
+}
+
+/* Issues: mobile-first single column, two masonry columns only on wide desktops */
+.issues-page-grid {
+  display: flex !important;
+  flex-direction: column !important;
+  columns: auto !important;
+  column-count: 1 !important;
+  gap: 1.25rem !important;
+}
+.issues-page-grid > .card {
+  display: block !important;
+  width: 100% !important;
+  min-height: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  flex: none !important;
+  box-sizing: border-box;
+}
+@media screen and (min-width: 900px) {
+  .issues-page-grid {
+    display: block !important;
+    columns: 2 !important;
+    column-count: 2 !important;
+    column-gap: 1.25rem !important;
+  }
+  .issues-page-grid > .card {
+    display: inline-block !important;
+    vertical-align: top;
+    margin-bottom: 1.25rem !important;
+    break-inside: avoid;
+  }
+}
+
+/* Website standards H and J */
+a,a:visited,a:hover,a:active,a:focus{text-decoration:none!important}
+body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}
+.site-footer{margin-top:auto}
+
+.theme-portrait{display:block;width:min(100%,360px);margin:20px auto;overflow:visible}.theme-portrait img{display:block;width:100%;height:auto;object-fit:contain;clip-path:none;mask-image:none;-webkit-mask-image:none}.hero{position:relative;overflow:hidden;padding-bottom:0!important}.hero>.container{display:flex;flex-direction:column;align-items:center;min-height:480px}.hero .theme-portrait{display:block;float:none;flex:none;align-self:center;width:min(80vw,430px);max-width:100%;margin:auto auto 0!important;line-height:0}.hero .theme-portrait img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:bottom;clip-path:none;mask-image:none;-webkit-mask-image:none}@media(max-width:768px){.hero>.container{min-height:360px}.hero .theme-portrait{width:min(75vw,390px)}}
+@media (min-width: 769px) { .homepage-issues-grid { display: grid; grid-template-columns: minmax(0, 1fr); max-width: 700px; margin-inline: auto; gap: 1.5rem; } .homepage-issues-grid .card { width: 100%; } }
+
+/* Fade the hero photograph fully into the opaque hero color before the next section. */
+.hero { isolation:isolate; background-color:var(--navy); }
+.hero::before { content:""; position:absolute; inset:0; z-index:0; pointer-events:none; background:linear-gradient(to bottom, transparent 48%, rgba(10,20,40,.42) 72%, var(--navy) 100%); }
+.hero>.container { position:relative; z-index:1; }
+/* Only the bottom edge of the portrait fades; its shoulders and proportions remain intact. */
+.hero .theme-portrait img { -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 87%,transparent 100%); mask-image:linear-gradient(to bottom,#000 0%,#000 87%,transparent 100%); }
+
+.homepage-issue-link { display:block; color:inherit; text-decoration:none; cursor:pointer; transition:transform .2s ease,box-shadow .2s ease; }
+.homepage-issue-link:hover { transform:translateY(-3px); }
+.homepage-issue-link:focus-visible { outline:3px solid var(--green); outline-offset:4px; }
+
+html{scrollbar-width:none}html::-webkit-scrollbar{display:none}body{overflow-x:hidden!important}*{animation:none!important;transition:none!important}
+</style>
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-inner">
+
+    <div class="logo-container">
+      <a href="index.html#top" class="logo" tabindex="-1">
+        DerekVerbrugge<span>4NH</span>
+      </a>
+      <div class="subtitle">Manchester Ward 5, District 25</div>
+    </div>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="site-navigation"
+     tabindex="-1">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span class="sr-only">Toggle navigation</span>
+    </button>
+
+    <nav
+      id="site-navigation"
+      class="nav"
+      aria-label="Main navigation"
+    >
+      <a href="issues.html" tabindex="-1">My Issues</a>
+      <a href="get-involved.html" tabindex="-1">Get Involved</a>
+      <a href="donate.html" class="btn btn-primary" tabindex="-1">Donate</a>
+    </nav>
+
+  </div>
+</header>
+
+
+
+  <section class="hero">
+    <div class="container">
+      <h1>ON THE RIGHT TRACK.</h1>
+      <picture class="theme-portrait"><source media="(prefers-color-scheme: light)" srcset="../blue_shirt_opaque_fixed.png"><img src="../orange_shirt_opaque_fixed.png" alt="Portrait of Derek Verbrugge" loading="eager" decoding="async"></picture>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title"><a href="issues.html" tabindex="-1">My Issues</a></h2>
+      <div class="card-grid homepage-issues-grid">
+        <a href="issues.html#affordable-homes" class="card homepage-issue-link" tabindex="-1">
+          <h3>Affordable Homes</h3>
+          <p>Make housing more affordable by reducing zoning and permitting barriers to building homes on private property. Allow people to live in campers and recreational vehicles on private land with reasonable health and safety standards, and repeal New Hampshire's real estate transfer tax to reduce the cost of buying and selling property. Respect property owners' choices and expand affordable living options.</p>
+        </a>
+        <a href="issues.html#end-car-registration" class="card homepage-issue-link" tabindex="-1">
+          <h3>End Car Registration</h3>
+          <p>I helped end New Hampshire's safety and emissions inspections, and I'm not stopping there. I'll fight to end mandatory car registration and eliminate unnecessary fees that take money out of people's pockets.</p>
+        </a>
+        <a href="issues.html#medical-freedom" class="card homepage-issue-link" tabindex="-1">
+          <h3>Medical Freedom</h3>
+          <p>Your body. Your choice.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Ready to Get Involved?</h2>
+      <div style="text-align:center;">
+        <a href="get-involved.html" class="btn btn-primary" style="font-size:1.25rem; padding:18px 48px;" tabindex="-1">Get Involved Today</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#" class="logo" tabindex="-1">
+        DerekVerbrugge<span>4NH</span>
+      </a>
+      <p style="color: var(--green);">Manchester Ward 5, District 25</p>
+    </div>
+
+    <div class="social-links" aria-label="Social media">
+            <a class="social-link" href="https://x.com/Derek4NH" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" tabindex="-1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-7.43L5.55 22H2.4l7.25-8.3L1.8 2h6.4l4.43 6.76L18.9 2Zm-1.1 18h1.73L7.26 3.9H5.4L17.8 20Z"/></svg>
+              <span>X (Twitter)</span>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/share/1SbkPdbLom/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" tabindex="-1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.9 3.78-3.9 1.1 0 2.25.2 2.25.2v2.47H15.2c-1.25 0-1.64.78-1.64 1.58V12h2.79l-.45 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>
+              <span>Facebook</span>
+            </a>
+          </div>
+
+    <div class="footer-links">
+      <a href="issues.html" tabindex="-1">My Issues</a>
+      <a href="get-involved.html" tabindex="-1">Get Involved</a>
+      <a href="donate.html" tabindex="-1">Donate</a>
+    </div>
+
+
+
+    <p class="copyright">
+      Paid for by Derek Verbrugge.<br>
+      © <span id="copyright-year">2027</span> Derek Verbrugge.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

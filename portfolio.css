@@ -129,3 +129,19 @@ a.specialty:hover{border-color:var(--orange)}
 .preview-phone{right:10px;bottom:10px;width:106px;height:219px;aspect-ratio:auto;border-radius:12px}
 .preview-phone iframe{width:390px;height:844px;transform:scale(.25)}
 @media(max-width:340px){.project-preview.with-phone{min-height:214px;padding-right:22%}.preview-phone{width:94px;height:194px}.preview-phone iframe{transform:scale(.22)}}
+
+
+/* Certification previews: direct issuer links, three across on desktop and stacked on mobile. */
+.marketing-credentials{display:block;scroll-margin-top:110px}
+.marketing-credentials h4{margin:0 0 18px;font-size:clamp(1.15rem,2.3vw,1.45rem);letter-spacing:-.025em}
+.credential-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.credential-card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:var(--panel);overflow:hidden;transition:border-color .18s ease,transform .18s ease}
+.credential-card:hover,.credential-card:focus-visible{border-color:var(--orange);transform:translateY(-3px)}
+.credential-preview{display:grid;place-items:center;min-height:180px;aspect-ratio:16/10;background:#fff;border-bottom:1px solid var(--line);padding:18px}
+.credential-preview img{display:block;max-width:100%;width:auto;height:auto;max-height:156px;object-fit:contain}
+.credential-preview--issuer img{width:min(75%,180px);max-height:100px}
+.credential-copy{display:flex;flex-direction:column;align-items:flex-start;gap:7px;flex:1;padding:20px}
+.credential-issuer{font-size:.69rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--orange)}
+.credential-copy strong{font-size:clamp(1.05rem,1.7vw,1.3rem);line-height:1.22;letter-spacing:-.025em;overflow-wrap:anywhere}
+.credential-action{margin-top:auto;padding-top:8px;color:var(--green2);font-size:.77rem;font-weight:800;text-transform:uppercase;letter-spacing:.045em}
+@media(max-width:760px){.marketing-credentials{scroll-margin-top:132px}.credential-grid{grid-template-columns:1fr;gap:14px}.credential-preview{min-height:175px;aspect-ratio:auto}.credential-preview img{max-height:142px}}

@@ -171,21 +171,20 @@ Responsive web development, visual design, search visibility, and campaign strat
 Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
-HTML · CSS · JavaScript · Schema.org View project
+HTML · CSS · JavaScript · Schema.org Visit website
 Business website
 SiteGauge.net
 A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
-HTML · CSS · JavaScript · Google Apps Script View project
+HTML · CSS · JavaScript · Google Apps Script Visit website
 Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
-HTML · CSS · JavaScript View project
+HTML · CSS · JavaScript Open template
 Campaign website template
 Gold Smith
 A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
-HTML · CSS · JavaScript View project
+HTML · CSS · JavaScript Open template
 More work
-Web development portfolio
 Design & marketing
 Visual identity, digital design, effective messaging, campaign strategy, and measurement work together to connect creative work with business objectives.
 Railway graphic design

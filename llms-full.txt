@@ -171,6 +171,7 @@ Responsive web development, visual design, search visibility, and campaign strat
 Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
+Portfolio preview: current forest green, burgundy and ivory design, Cinzel lettering, and original photography rendered at desktop and mobile sizes.
 HTML · CSS · JavaScript · Schema.org Visit website
 Business website
 SiteGauge.net
@@ -376,6 +377,7 @@ Desktop and mobile previews are static, non-interactive renders of the original 
 Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
+Portfolio preview: current forest green, burgundy and ivory design, Cinzel lettering, and original photography rendered at desktop and mobile sizes.
 HTML · CSS · JavaScript · Schema.org Visit website Source code
 Business website
 SiteGauge.net

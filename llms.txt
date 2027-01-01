@@ -11,5 +11,6 @@
 - [DerekVerbrugge.com Interior Painting](https://derekverbrugge.com/software-and-digital-assets.html)
 - [Software Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/software-development.html)
 - [Web Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/web-development.html)
+- [MichaelRohan.com project preview](https://derekverbrugge.com/#michael-rohan): Updated desktop and mobile render of the website.
 
 [Full text](https://derekverbrugge.com/llms-full.txt)

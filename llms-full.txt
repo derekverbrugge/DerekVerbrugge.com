@@ -188,6 +188,10 @@ Campaign website
 Derek4NH
 A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
 HTML · CSS · JavaScript Visit website
+Local service website
+Derek's Detailing
+A responsive automotive detailing website with custom branding, a service and pricing menu, and an interactive estimate calculator.
+HTML · CSS · JavaScript Visit website
 More work
 Design & marketing
 Visual identity, digital design, effective messaging, campaign strategy, and measurement work together to connect creative work with business objectives.
@@ -397,3 +401,8 @@ Campaign website
 Derek4NH
 A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
 HTML · CSS · JavaScript Visit website
+Local service website
+Derek's Detailing
+A responsive automotive detailing website with custom branding, a service and pricing menu, and an interactive estimate calculator.
+HTML · CSS · JavaScript Visit website Source code
+Project: https://derekverbrugge.github.io/DereksDetailing/

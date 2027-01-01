@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Derek’s Detailing | Portfolio preview</title><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src https://derekverbrugge.github.io; form-action 'none'; base-uri 'none'">
+<style>
+/* Base layout and responsive theme. */
+:root {
+  color-scheme:dark;
+--bg:#0b0d10;
+--panel:#15191d;
+--accent:#b7f343;
+--text:#f5f7f8;
+--muted:#abb5bc}
+* {
+  box-sizing:border-box}
+html {
+  scroll-behavior:smooth}
+body {
+  margin:0;
+background:var(--bg);
+color:var(--text);
+font:16px/1.55 system-ui,Arial,sans-serif}
+a {
+  color:inherit;
+text-decoration:none}
+.wrap {
+  width:min(1100px,92%);
+margin:auto}
+.site-header {
+  position:sticky;
+top:0;
+background:#101418f5;
+border-bottom:1px solid #303840;
+z-index:5}
+nav,.foot {
+  display:flex;
+align-items:center;
+justify-content:space-between;
+gap:20px;
+padding:17px 0}
+.brand {
+  font-weight:900;
+letter-spacing:.08em}
+.mark {
+  display:inline-grid;
+place-items:center;
+width:32px;
+height:32px;
+border-radius:7px;
+background:var(--accent);
+color:#101510;
+margin-right:9px}
+.navlinks {
+  display:flex;
+align-items:center;
+gap:22px}
+.btn,button {
+  display:inline-block;
+background:var(--accent);
+color:#101510;
+border:0;
+border-radius:8px;
+padding:12px 19px;
+font-weight:800;
+cursor:pointer}
+.hero {
+  padding:100px 0 80px;
+background:radial-gradient(ellipse at 80% 10%,#354927 0,transparent 45%),linear-gradient(135deg,#12171b,#090b0e)}
+.eyebrow {
+  color:var(--accent);
+text-transform:uppercase;
+letter-spacing:.16em;
+font-size:13px;
+font-weight:800}
+h1 {
+  font-size:clamp(42px,7vw,84px);
+line-height:1.04;
+max-width:850px;
+margin:18px 0}
+h2 {
+  font-size:clamp(30px,4vw,44px);
+margin:0 0 12px}
+p {
+  color:var(--muted)}
+.hero p {
+  max-width:650px;
+font-size:19px}
+section {
+  padding:72px 0}
+.grid {
+  display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:18px}
+.card {
+  background:var(--panel);
+border:1px solid #30373c;
+border-radius:16px;
+padding:24px}
+.card h3 {
+  margin:0 0 10px}
+.price {
+  font-size:32px;
+color:var(--accent);
+font-weight:900}
+.tag {
+  font-size:13px;
+color:var(--muted)}
+.card p {
+  font-size:14px}
+.muted {
+  background:#101419}
+.row {
+  display:flex;
+justify-content:space-between;
+gap:20px;
+padding:13px 0;
+border-bottom:1px solid #30373c}
+.row strong {
+  color:var(--accent);
+white-space:nowrap}
+label {
+  display:block;
+margin:13px 0}
+select,input[type=number] {
+  background:#252b30;
+color:white;
+padding:12px;
+border:1px solid #59636b;
+border-radius:8px;
+max-width:100%}
+.quote {
+  max-width:680px}
+.quote .price {
+  margin-top:15px}
+.foot {
+  border-top:1px solid #30373c;
+color:var(--muted);
+font-size:14px}
+.foot a:hover,.navlinks a:hover {
+  color:var(--accent)}
+@media(max-width:720px) {
+  .grid {
+  grid-template-columns:1fr}
+.navlinks {
+  gap:10px;
+font-size:12px}
+.brand {
+  font-size:12px}
+.hero {
+  padding:65px 0}
+.foot {
+  flex-wrap:wrap}
+}
+
+/* Purple accent layer;
+ lime remains the primary action color. */
+:root  {
+   --purple: #b48aff;
+ }
+
+.hero  {
+   background: radial-gradient(ellipse at 80% 10%, #4a2e64 0, transparent 48%), linear-gradient(135deg, #17131e, #090b0e);
+ }
+
+.eyebrow  {
+   color: var(--purple);
+ }
+
+.mark  {
+   background: var(--purple);
+ color: #171020;
+ }
+
+.card  {
+   border-color: #493653;
+ }
+
+.card:hover  {
+   border-color: var(--purple);
+ }
+
+.navlinks a:hover, .foot a:hover  {
+   color: var(--purple);
+ }
+
+:focus-visible  {
+   outline: 2px solid var(--purple);
+ outline-offset: 3px;
+ }
+
+
+/* Interactive package cards. */
+.package-card { cursor: pointer; transition: border-color .2s, transform .2s; }
+.package-card:hover, .package-card:focus-visible { border-color: var(--purple, #b48aff); transform: translateY(-2px); }
+.package-card::after { content: "Select package →"; display: block; margin-top: 14px; color: var(--purple, #b48aff); font-weight: 700; }
+
+/* Floating frosted-glass navigation with a Gaussian backdrop blur. */
+#site-header {
+  position: sticky;
+  top: 12px;
+  z-index: 50;
+  height: 0;
+}
+.site-header {
+  position: relative;
+  top: 0;
+  width: min(1100px, calc(100% - 24px));
+  margin: 0 auto;
+  border: 1px solid rgba(180, 138, 255, .28);
+  border-radius: 18px;
+  background: rgba(19, 16, 28, .48);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  backdrop-filter: blur(22px) saturate(150%);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .22);
+}
+.site-header .wrap { width: calc(100% - 28px); }
+.site-header nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 14px;
+  padding: 12px 0;
+}
+.site-header .brand {
+  font-size: 15px;
+  letter-spacing: .01em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.site-header .navlinks {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: nowrap;
+  gap: clamp(8px, 2vw, 22px);
+  margin-left: auto;
+}
+.site-header .navlinks a {
+  white-space: nowrap;
+  font-size: 14px;
+}
+.site-header .navlinks .btn {
+  padding: 10px 13px;
+  white-space: nowrap;
+}
+.hero { padding-top: 140px; }
+@media (max-width: 600px) {
+  .site-header { width: calc(100% - 16px); border-radius: 14px; }
+  .site-header .wrap { width: calc(100% - 20px); }
+  .site-header nav { gap: 8px; padding: 10px 0; }
+  .site-header .brand { font-size: 11px; letter-spacing: -.02em; }
+  .site-header .navlinks { gap: 8px; }
+  .site-header .navlinks a { font-size: 11px; }
+  .site-header .navlinks .btn { padding: 8px 9px; }
+  .hero { padding-top: 135px; }
+}
+@media (max-width: 380px) {
+  .site-header .brand { font-size: 10px; }
+  .site-header .navlinks { gap: 6px; }
+  .site-header .navlinks a { font-size: 10px; }
+  .site-header .navlinks .btn { padding: 7px; }
+}
+
+/* The hero's approach card introduces the work without a separate page section. */
+.approach-card {
+  margin-top: 42px;
+  max-width: 760px;
+  padding: clamp(22px, 4vw, 36px);
+  border: 1px solid rgba(180, 138, 255, .38);
+  border-radius: 18px;
+  background: rgba(27, 20, 37, .72);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .18);
+}
+.approach-card h2 { margin: 8px 0 12px; }
+.approach-card p { margin: 0; font-size: 16px; }
+#services, #addons, #quote { scroll-margin-top: 120px; }
+
+/* Prominent lime-green text wordmark in the floating header. */
+.site-header .brand {
+  color: #ffd21a;
+  font-size: clamp(17px, 2.6vw, 25px);
+  font-weight: 900;
+  letter-spacing: -.035em;
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .site-header .brand { font-size: clamp(16px, 4vw, 20px); }
+  .site-header .navlinks a { font-size: 11px; }
+  .site-header nav { gap: 6px; }
+}
+.quote-actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+.quote-actions .btn { text-align:center; }
+
+/* Two equal-width quote actions, contact first, including on mobile. */
+.quote-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+.quote-actions > .btn,
+.quote-actions > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 64px;
+  padding: 12px 10px;
+  text-align: center;
+  white-space: normal;
+  line-height: 1.25;
+  font-size: clamp(12px, 2.8vw, 15px);
+}
+.hero-note { font-size: 15px; line-height: 1.6; opacity: .85; max-width: 720px; }
+
+/* Lightweight responsive portrait placement: no image JavaScript dependency. */
+.hero-layout { display:grid; grid-template-columns:minmax(0, 1.5fr) minmax(230px, 1fr); gap:clamp(20px,4vw,56px); align-items:center; }
+.hero-copy { min-width:0; }
+/* Fade the lower torso into the hero background without altering the portrait asset. */
+.hero-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 63%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 63%, transparent 100%);
+}
+.hero-portrait[hidden] { display:none; }
+@media(max-width:700px) {
+  .hero-layout { grid-template-columns:1fr; }
+  .hero-portrait { max-width:400px; margin:0 auto; }
+}
+.quote-field { display:flex; flex-direction:column; align-items:flex-start; gap:10px; margin:24px 0; }
+.quote-field select { width:min(100%,300px); min-height:48px; }
+.quote-field input[type=number] { width:110px; min-height:48px; }
+a,a:visited,a:hover,a:active,a:focus{text-decoration:none!important}body{min-height:100vh;display:flex;flex-direction:column}main{flex:1;width:100%}#site-footer{margin-top:auto}#site-footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
+</style>
+<style>#site-footer{width:100%;margin-top:auto}#site-footer .clean-footer{display:block;text-align:center;padding:24px 12px;color:var(--muted);font-size:.85rem}#site-footer .clean-footer p{display:block;margin:0 0 12px;line-height:1.5}#site-footer .clean-footer span{display:inline}#site-footer .clean-footer nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 20px}#site-footer .clean-footer a{color:inherit;text-decoration:none}#site-footer .clean-footer a:hover{color:var(--text)}#site-footer .clean-footer .footer-copy{white-space:normal} </style>
+</head>
+<body id="top"><!-- Static fallback ensures navigation remains usable if JavaScript or a fragment request fails. -->
+<div id="site-header">
+<!-- Floating navigation shared across the site. -->
+<header class="site-header">
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <!-- The business name is the wordmark; no icon or logomark. -->
+      <a class="brand" href="#top">Derek's Detailing</a>
+      <div class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#addons">Add-Ons</a>
+        <a href="#quote" class="btn">Get a Quote!</a>
+      </div>
+    </nav>
+  </div>
+</header>
+</div>
+<main>
+<div class="hero">
+<div class="wrap hero-layout">
+<div class="hero-copy">
+<div class="eyebrow">
+Manchester, New Hampshire · Hand-finished detailing</div>
+<h1>Clean finish.<br>Clear pricing.</h1>
+<p>Clearer headlights, cleaner glass, and a finish you can see clearly. I offer headlight restoration, careful clear-coat scratch reduction, hand washing, 3D Bead It Up ceramic spray protection, and interior surface care—all finished by hand with Chemical Guys and 3D Car Care products. For the optional $25 premium finish, I use TEC582 as a drying aid on the freshly washed, still-damp exterior; it helps the drying towel glide while laying down ceramic spray protection. I use Rain-X water-repellent glass treatments that help rain, salt spray, and road grime shed more easily from treated glass in wet and winter driving.</p>
+<p class="hero-note">Headlight restoration and scratch reduction depends on lense thickness and clear-coat condition, and complete restoration or removal cannot be guaranteed. Services are subject to vehicle inspection.</p>
+<a class="btn" href="#quote">Build your quote</a>
+</div>
+<!-- Portrait appears automatically once the image asset is uploaded to assets/. -->
+<img class="hero-portrait" src="https://derekverbrugge.github.io/DereksDetailing/assets/derek-flannel.png" alt="Derek wearing his orange and charcoal flannel shirt" width="600" height="600" />
+</div>
+</div>
+<section id="services">
+<div class="wrap">
+<div class="eyebrow">
+Our services</div>
+<h2>Exterior packages</h2>
+<p>Every exterior package includes hand washing, 3D Bead It Up ceramic spray protection, and cleaning of accessible wheels and exterior brake components without disassembly. Add TEC582 for $25 on any vehicle: I apply it as a drying aid to the clean, damp exterior while towel-drying, then top it with 3D Bead It Up for a glossy finish. 3D Bead It Up typically provides about 3 months of protection, while TEC582 provides about 6 months. Actual longevity varies with weather, washing, and vehicle use. This is an optional upgrade, not a replacement for the standard finish.</p>
+<div class="grid">
+<div class="card package-card" role="button" tabindex="0" data-vehicle="sedan" aria-label="Select Sedan / Coupe package">
+<h3>Sedan / Coupe</h3>
+<div class="price">
+$115</div>
+<p>Hand wash, wheels and accessible brakes, 3D Bead It Up ceramic spray protection.</p>
+</div>
+<div class="card package-card" role="button" tabindex="0" data-vehicle="suv" aria-label="Select SUV / Crossover package">
+<h3>SUV / Crossover</h3>
+<div class="price">
+$125</div>
+<p>Hand wash, wheels and accessible brakes, 3D Bead It Up ceramic spray protection.</p>
+</div>
+<div class="card package-card" role="button" tabindex="0" data-vehicle="large" aria-label="Select Large Truck / Van package">
+<h3>Large Truck / Van</h3>
+<div class="price">
+$150</div>
+<p>Hand wash, wheels and accessible brakes, 3D Bead It Up ceramic spray protection.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="addons" class="muted">
+<div class="wrap">
+<h2>Restoration & add-ons</h2>
+<div class="row"><span>Glass cleaning + Rain-X water-repellent glass treatment</span><strong>+$35</strong></div>
+<div class="row"><span>TEC582 premium ceramic spray layer, topped with 3D Bead It Up · any vehicle</span><strong>+$25</strong></div>
+<div class="row"><span>Single headlight · wet sanding + UV coating</span><strong>+$40</strong></div>
+<div class="row"><span>Pair of headlights · wet sanding + UV coating</span><strong>+$80</strong></div>
+<div class="row"><span>Clear-coat scratch reduction · per panel</span><strong>+$50</strong></div>
+<div class="row"><span>Interior surface detail · all vehicle sizes</span><strong>+$50</strong></div>
+<div class="row"><span>Cerakote plastic restoration · sedan / coupe</span><strong>+$30</strong></div>
+<div class="row"><span>Cerakote plastic restoration · SUV / crossover</span><strong>+$40</strong></div>
+<div class="row"><span>Cerakote plastic restoration · large truck / van</span><strong>+$50</strong></div>
+<div class="row"><span>Rubber and tire dressing + UV protection</span><strong>+$35</strong></div>
+<p>Rain-X water-repellent glass treatment helps rain bead and roll off exterior glass and makes salt spray and road grime easier to clear during winter driving. It does not melt ice or replace winter washer fluid. Glass is cleaned before application; results vary with conditions and use.</p><p>Interior surface detail covers dashboard, console, door panels and compatible hard surfaces;
+ excludes floors, carpets, vacuuming, upholstery extraction and deep seat cleaning.</p>
+</div>
+</section>
+<section id="quote" class="muted">
+<div class="wrap quote">
+<h2>Build an estimate</h2>
+<div class="card">
+<label class="quote-field">Vehicle type <select id="vehicle"><option value="sedan">Sedan / Coupe</option><option value="suv">SUV / Crossover</option><option value="large">Large Truck / Van</option></select></label><label><input id="exterior" type="checkbox" checked> Exterior wash + 3D Bead It Up ceramic spray + wheel/brake cleaning</label><label><input id="glass" type="checkbox"> Glass cleaning + Rain-X water-repellent treatment (+$35)</label><label><input id="tec582" type="checkbox"> TEC582 premium ceramic protection, finished with 3D Bead It Up (+$25, any vehicle)</label><label class="quote-field">Headlight restoration <select id="headlights"><option value="0">None</option><option value="40">Single — $40</option><option value="80">Pair — $80</option></select></label><label class="quote-field">Clear-coat scratch reduction panels ($50 each) <input id="panels" type="number" min="0" max="20" value="0"></label><label><input id="interior" type="checkbox"> Interior surface detail</label><label><input id="plastic" type="checkbox"> Cerakote plastic restoration (sedan $30 · SUV $40 · truck/van $50)</label><label><input id="rubber" type="checkbox"> Rubber/tire dressing + UV protection (+$35)</label><div class="price" id="total">
+$115</div>
+<p id="summary">Exterior wash + 3D Bead It Up ceramic spray + wheels/brakes — $115</p>
+<div class="quote-actions"><a id="email-quote" class="btn" href="#quote">Contact me about your quote</a><button id="copy" type="button">Copy itemized quote</button></div><p class="tag">Estimates subject to vehicle condition and inspection.</p>
+</div>
+</div>
+</section>
+</main>
+<div id="site-footer"><footer class="clean-footer"><div class="wrap"><p class="footer-copy">© <span id="year">2027</span> Derek's Detailing</p><nav aria-label="Footer navigation"><a href="#top">Home</a><a href="#services">Services</a><a href="#addons">Add-Ons</a><a href="#quote">Get a Quote!</a></nav></div></footer></div>
+
+
+</body>
+</html>

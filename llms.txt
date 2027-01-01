@@ -11,4 +11,6 @@
 - [Software Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/software-development.html)
 - [Web Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/web-development.html)
 
+- [Derek's Detailing project](https://derekverbrugge.com/web-development.html#dereks-detailing)
+
 [Full text](https://derekverbrugge.com/llms-full.txt)

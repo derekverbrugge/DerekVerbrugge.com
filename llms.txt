@@ -10,6 +10,5 @@
 - [DerekVerbrugge.com Interior Painting](https://derekverbrugge.com/software-and-digital-assets.html)
 - [Software Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/software-development.html)
 - [Web Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/web-development.html)
-- [Derek4NH project preview](https://derekverbrugge.com/web-development.html#derek4nh): Desktop and mobile campaign website design.
 
 [Full text](https://derekverbrugge.com/llms-full.txt)

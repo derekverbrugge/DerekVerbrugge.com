@@ -1,4 +1,3 @@
-# Static portfolio preview documents use noindex; leave them crawlable.
 User-agent: *
 Allow: /
 Disallow: /header.html

@@ -123,3 +123,9 @@ a.specialty:hover{border-color:var(--orange)}
 .work-anchor{display:block;height:0;scroll-margin-top:110px;overflow:hidden}
 .design-marketing .specialties{margin-top:28px}
 @media(max-width:760px){.work-anchor{scroll-margin-top:132px}.design-marketing .specialties{margin-top:22px}}
+
+/* A full 390 × 844 mobile viewport in every project preview. The phone is intentionally layered over the desktop. */
+.project-preview.with-phone{display:flex;align-items:center;min-height:239px;padding-right:min(85px,23%);padding-bottom:12px}
+.preview-phone{right:10px;bottom:10px;width:106px;height:219px;aspect-ratio:auto;border-radius:12px}
+.preview-phone iframe{width:390px;height:844px;transform:scale(.25)}
+@media(max-width:340px){.project-preview.with-phone{min-height:214px;padding-right:22%}.preview-phone{width:94px;height:194px}.preview-phone iframe{transform:scale(.22)}}

@@ -38,6 +38,31 @@ About
 Contact
 Copywrite © 2020 Derek Verbrugge - All Rights Reserved
 
+## Digital Marketing Portfolio | Derek Verbrugge
+Source: https://derekverbrugge.com/digital-marketing.html
+
+Home / Portfolio
+Digital marketing.
+Marketing design, clear information hierarchy, campaign strategy, SEO, and analytics.
+Marketing capabilities
+Search visibility
+SEO-friendly architecture, metadata, structured data, sitemap and robots configuration.
+Campaign strategy
+Clear messaging, landing pages, digital content, and calls to action built around audience needs.
+Analytics & measurement
+Google Analytics, campaign measurement, and practical reporting.
+Certifications
+Google Analytics (GA4), Google Ads, and HubSpot Digital Marketing.
+Related projects
+Business website
+SiteGauge.net
+A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
+HTML · CSS · JavaScript · Google Apps Script Visit website Source code
+Professional portfolio
+MichaelRohan.com
+A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
+HTML · CSS · JavaScript · Schema.org Visit website Source code
+
 ## Derek's Rent & Work Recovery Fund | Derek Verbrugge
 Source: https://derekverbrugge.com/donate.html
 
@@ -142,11 +167,10 @@ Donate on GoFundMe ↗
 Share Fundraiser
 Back to Portfolio
 
-## Fine Art Portfolio
+## Fine Art Portfolio | Derek Verbrugge
 Source: https://derekverbrugge.com/fine-art.html
 
-Home
-/ Portfolio
+Home / Portfolio
 Fine art.
 Traditional pencil art grounded in observation, proportion, composition, and carefully considered detail.
 Pencil artwork by Derek Verbrugge
@@ -155,8 +179,42 @@ Pencil artwork by Derek Verbrugge
 Pencil artwork by Derek Verbrugge
 Pencil artwork by Derek Verbrugge
 Pencil artwork by Derek Verbrugge
-Pencil artwork by Derek Verbrugge
-View on ArtStation
+Pencil artwork by Derek Verbrugge View on ArtStation
+
+## Graphic Design Portfolio | Derek Verbrugge
+Source: https://derekverbrugge.com/graphic-design.html
+
+Home / Portfolio
+Graphic design.
+Digital graphic design, visual identity, interface concepts, and technically researched digital artwork.
+Visual identity & interface design
+Original web design concepts demonstrating distinct graphic systems and campaign layouts.
+Campaign website template
+Gold Smith
+A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
+HTML · CSS · JavaScript Open template Source code
+Campaign website template
+Vision Campaign
+A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
+HTML · CSS · JavaScript Open template Source code Explore my Figma designs
+Digital artwork & liveries
+Aircraft liveries and replica motorsport graphics, reproduced with attention to visual detail. Images come from my existing digital artwork portfolio.
+Helvetic Airways
+FlightGear aircraft livery
+Fuji Dream Airlines — blue
+FlightGear aircraft livery
+Fuji Dream Airlines — red
+FlightGear aircraft livery
+To Tip Lancia 037
+Forza replica livery
+Alitalia Lancia Stratos
+Forza replica livery
+John Harvey Holden Torana A9X
+Forza replica livery
+Holden Monaro rally car
+Forza replica livery
+Toyota Corolla SR5 rally car
+Forza replica livery Railway design work ArtStation
 
 ## Derek Verbrugge | Digital Design, Marketing & Web Development
 Source: https://derekverbrugge.com/
@@ -164,7 +222,9 @@ Source: https://derekverbrugge.com/
 Marketing · Design · Development
 Technical detail.
 Visual craft.
-I create clean, concise, and responsive digital experiences that help communicate ideas clearly. My work combines responsive web development, graphic design, marketing strategy, and technical research.
+I create clean, concise, and responsive digital
+experiences that help communicate ideas clearly.
+My work combines responsive web development, graphic design, marketing strategy, and technical research.
 View My Work
 Start a Project
 Selected
@@ -173,33 +233,27 @@ Explore responsive websites, interactive landing pages, reusable templates, and 
 Professional portfolio
 MichaelRohan.com
 A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
-HTML · CSS · JavaScript · Schema.org
-View project
+HTML · CSS · JavaScript · Schema.org View project
 Business website
 SiteGauge.net
 A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
-HTML · CSS · JavaScript · Google Apps Script
-View project
+HTML · CSS · JavaScript · Google Apps Script View project
 Editorial website
 MogulWorks.co
 A distinctive editorial website exploring Boston & Maine steam locomotives, with technical diagrams, readable typography, and a responsive information hierarchy.
-HTML · CSS · JavaScript
-View project
+HTML · CSS · JavaScript View project
 Template collection
 One-page Website Templates
 A reusable front-end template collection featuring separate shared navigation components and responsive layouts.
-HTML · CSS · JavaScript
-View project
+HTML · CSS · JavaScript View project
 Campaign website template
 Gold Smith
 A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
-HTML · CSS · JavaScript
-View project
+HTML · CSS · JavaScript View project
 Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
-HTML · CSS · JavaScript
-View project
+HTML · CSS · JavaScript View project
 More work
 Web development portfolio
 Graphic
@@ -212,8 +266,7 @@ Forza replica livery
 Visual identity & UI
 Gold Smith
 Campaign website concept with a cohesive visual system.
-Graphic design portfolio
-View my Figma work
+Graphic design portfolio View my Figma work
 More expertise.
 Explore the other areas where I combine creative and technical thinking.
 Digital marketing
@@ -224,20 +277,42 @@ Fine art
 Traditional pencil drawing and visual craftsmanship.
 My design
 philosophy.
-Good design should make sense without explanation. I study marketing campaign strategy and design with the goal of understanding not only how something looks, but how it communicates, guides attention, and encourages action.
+Good design should make sense without explanation. I study marketing campaign
+strategy and design with the goal of understanding
+not only how something looks, but how it communicates,
+guides attention, and encourages action.
 Clean
-Remove visual noise and focus attention on the information and actions that matter.
+Remove visual noise and focus attention on
+the information and actions that matter.
 Concise
-Use clear messaging and purposeful content rather than overwhelming the audience.
+Use clear messaging and purposeful content
+rather than overwhelming the audience.
 Fluid
-Create layouts and interactions that adapt naturally across devices and screen sizes.
+Create layouts and interactions that adapt
+naturally across devices and screen sizes.
 Intuitive
-Make navigation, information, and calls to action easy to understand and use.
+Make navigation, information, and calls to
+action easy to understand and use.
 About Derek
-Creative thinking with a technical foundation.
-I am a digital designer and software developer with an interdisciplinary background spanning marketing, graphic design, web development, software engineering, digital content, simulation, and traditional art.
-I study marketing campaign strategies and design to better understand how creative work connects with audiences and business objectives. My Computer Engineering studies give me a complementary technical foundation for working with software, websites, systems, and emerging technology.
-I am particularly interested in projects where strategy, design, technology, and communication overlap. Whether you need help developing a website, creating campaign assets, refining a brand, producing digital content, or contributing technical expertise, I am open to collaboration and project-based work.
+Creative thinking
+with a technical foundation.
+I am a digital designer and software developer
+with an interdisciplinary background spanning
+marketing, graphic design, web development,
+software engineering, digital content, simulation,
+and traditional art.
+I study marketing campaign strategies and design
+to better understand how creative work connects
+with audiences and business objectives. My
+Computer Engineering studies give me a complementary
+technical foundation for working with software,
+websites, systems, and emerging technology.
+I am particularly interested in projects where
+strategy, design, technology, and communication
+overlap. Whether you need help developing a website,
+creating campaign assets, refining a brand, producing
+digital content, or contributing technical expertise,
+I am open to collaboration and project-based work.
 Location
 Manchester, New Hampshire
 Education
@@ -246,7 +321,10 @@ Focus
 Design · Marketing · Development
 Have a project
 in mind?
-If you are looking for someone who can contribute both creative and technical thinking, I would be glad to hear about your project, your goals, and what you need help building.
+If you are looking for someone who can contribute
+both creative and technical thinking, I would be
+glad to hear about your project, your goals, and
+what you need help building.
 Discuss a Project
 Hire Me on Upwork ↗
 Connect on LinkedIn ↗
@@ -279,11 +357,10 @@ About
 Contact
 Copywrite © 2020 Derek Verbrugge - All Rights Reserved
 
-## Professional Portfolio
+## Portfolio | Derek Verbrugge
 Source: https://derekverbrugge.com/portfolio.html
 
-Home
-/ Portfolio
+Home / Portfolio
 Portfolio.
 Explore design, development, marketing and artistic work.
 Web development
@@ -299,7 +376,7 @@ Traditional pencil artwork.
 Interior painting
 Previous residential interior work.
 
-## Software and Digital Assets
+## DerekVerbrugge.com Interior Painting
 Source: https://derekverbrugge.com/software-and-digital-assets.html
 
 DerekVerbrugge.com
@@ -335,136 +412,10 @@ About
 Contact
 Copywrite © 2020 Derek Verbrugge - All Rights Reserved
 
-## Web Development Portfolio
-Source: https://derekverbrugge.com/web-development.html
-
-Home
-/ Portfolio
-Web development.
-Responsive websites and front-end experiences, from business landing pages and editorial projects to reusable website templates.
-Selected projects
-Desktop and mobile previews are static, non-interactive renders of the original project source. Open a project to explore its full website.
-Professional portfolio
-MichaelRohan.com
-A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
-HTML · CSS · JavaScript · Schema.org
-Visit website
-Source code
-Business website
-SiteGauge.net
-A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
-HTML · CSS · JavaScript · Google Apps Script
-Visit website
-Source code
-Editorial website
-MogulWorks.co
-A distinctive editorial website exploring Boston & Maine steam locomotives, with technical diagrams, readable typography, and a responsive information hierarchy.
-HTML · CSS · JavaScript
-Visit website
-Source code
-Template collection
-One-page Website Templates
-A reusable front-end template collection featuring separate shared navigation components and responsive layouts.
-HTML · CSS · JavaScript
-Open template
-Source code
-Campaign website template
-Gold Smith
-A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
-HTML · CSS · JavaScript
-Open template
-Source code
-Campaign website template
-Vision Campaign
-A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
-HTML · CSS · JavaScript
-Open template
-Source code
-Also in development
-TreadOnMeBaby.com
-— e-commerce storefront development, payment integration, and fulfillment workflows. The storefront relies on live product data and is not included in the static preview gallery.
-
-
-## Graphic Design Portfolio
-Source: https://derekverbrugge.com/graphic-design.html
-
-Home
-/ Portfolio
-Graphic design.
-Digital graphic design, visual identity, interface concepts, and technically researched digital artwork.
-Visual identity & interface design
-Original web design concepts demonstrating distinct graphic systems and campaign layouts.
-Campaign website template
-Gold Smith
-A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
-HTML · CSS · JavaScript
-Open template
-Source code
-Campaign website template
-Vision Campaign
-A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
-HTML · CSS · JavaScript
-Open template
-Source code
-Explore my Figma designs
-Digital artwork & liveries
-Aircraft liveries and replica motorsport graphics, reproduced with attention to visual detail. Images come from my existing digital artwork portfolio.
-Helvetic Airways
-FlightGear aircraft livery
-Fuji Dream Airlines — blue
-FlightGear aircraft livery
-Fuji Dream Airlines — red
-FlightGear aircraft livery
-To Tip Lancia 037
-Forza replica livery
-Alitalia Lancia Stratos
-Forza replica livery
-John Harvey Holden Torana A9X
-Forza replica livery
-Holden Monaro rally car
-Forza replica livery
-Toyota Corolla SR5 rally car
-Forza replica livery
-Railway design work
-ArtStation
-
-
-## Digital Marketing Portfolio
-Source: https://derekverbrugge.com/digital-marketing.html
-
-Home
-/ Portfolio
-Digital marketing.
-Marketing design, clear information hierarchy, campaign strategy, SEO, and analytics.
-Marketing capabilities
-Search visibility
-SEO-friendly architecture, metadata, structured data, sitemap and robots configuration.
-Campaign strategy
-Clear messaging, landing pages, digital content, and calls to action built around audience needs.
-Analytics & measurement
-Google Analytics, campaign measurement, and practical reporting.
-Certifications
-Google Analytics (GA4), Google Ads, and HubSpot Digital Marketing.
-Related projects
-Business website
-SiteGauge.net
-A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
-HTML · CSS · JavaScript · Google Apps Script
-Visit website
-Source code
-Professional portfolio
-MichaelRohan.com
-A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
-HTML · CSS · JavaScript · Schema.org
-Visit website
-Source code
-
-
-## Software Development Portfolio
+## Software Development Portfolio | Derek Verbrugge
 Source: https://derekverbrugge.com/software-development.html
 
-Home
-/ Portfolio
+Home / Portfolio
 Software development.
 Programming, automation, technical experimentation, quality testing, and open-source software.
 Selected code repositories
@@ -475,7 +426,39 @@ Testing and quality assurance examples.
 WordPress cookie plugin
 WordPress web development.
 FlightGear contribution
-Exterior reflectmaps, corrected model normals and liveries for an Embraer E-Jet project.
-View FlightGear project
-Explore all GitHub repositories
+Exterior reflectmaps, corrected model normals and liveries for an Embraer E-Jet project. View FlightGear project Explore all GitHub repositories
 
+## Web Development Portfolio | Derek Verbrugge
+Source: https://derekverbrugge.com/web-development.html
+
+Home / Portfolio
+Web development.
+Responsive websites and front-end experiences, from business landing pages and editorial projects to reusable website templates.
+Selected projects
+Desktop and mobile previews are static, non-interactive renders of the original project source. Open a project to explore its full website.
+Professional portfolio
+MichaelRohan.com
+A multi-page professional website with responsive layouts, cohesive art direction, and structured SEO metadata.
+HTML · CSS · JavaScript · Schema.org Visit website Source code
+Business website
+SiteGauge.net
+A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
+HTML · CSS · JavaScript · Google Apps Script Visit website Source code
+Editorial website
+MogulWorks.co
+A distinctive editorial website exploring Boston & Maine steam locomotives, with technical diagrams, readable typography, and a responsive information hierarchy.
+HTML · CSS · JavaScript Visit website Source code
+Template collection
+One-page Website Templates
+A reusable front-end template collection featuring separate shared navigation components and responsive layouts.
+HTML · CSS · JavaScript Open template Source code
+Campaign website template
+Gold Smith
+A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
+HTML · CSS · JavaScript Open template Source code
+Campaign website template
+Vision Campaign
+A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
+HTML · CSS · JavaScript Open template Source code
+Also in development
+TreadOnMeBaby.com — e-commerce storefront development, payment integration, and fulfillment workflows. The storefront relies on live product data and is not included in the static preview gallery.

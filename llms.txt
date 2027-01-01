@@ -2,17 +2,15 @@
 
 - [DerekVerbrugge.com About](https://derekverbrugge.com/about.html)
 - [DerekVerbrugge.com Contact](https://derekverbrugge.com/contact.html)
-- [Derek's Rent & Work Recovery Fund | Derek Verbrugge](https://derekverbrugge.com/donate.html): Workplace injury recovery, housing and transportation support, and a December 15, 2026 employment and rehabilitation update.
-- [DerekVerbrugge.com Fine Art](https://derekverbrugge.com/fine-art.html)
+- [Digital Marketing Portfolio | Derek Verbrugge](https://derekverbrugge.com/digital-marketing.html)
+- [Derek's Rent & Work Recovery Fund | Derek Verbrugge](https://derekverbrugge.com/donate.html)
+- [Fine Art Portfolio | Derek Verbrugge](https://derekverbrugge.com/fine-art.html)
+- [Graphic Design Portfolio | Derek Verbrugge](https://derekverbrugge.com/graphic-design.html)
 - [Derek Verbrugge | Digital Design, Marketing & Web Development](https://derekverbrugge.com/)
 - [DerekVerbrugge.com Interior Painting](https://derekverbrugge.com/interior-painting.html)
-- [Derek Verbrugge Portfolio](https://derekverbrugge.com/portfolio.html)
-- [Software and Digital Assets](https://derekverbrugge.com/software-and-digital-assets.html)
-
-## Professional portfolios
-- [Web Development](https://derekverbrugge.com/web-development.html): Responsive website project gallery with original desktop and mobile previews.
-- [Graphic Design](https://derekverbrugge.com/graphic-design.html): Interface concepts, visual identity, Figma, and digital artwork.
-- [Digital Marketing](https://derekverbrugge.com/digital-marketing.html): SEO, analytics, campaigns, and reputation management.
-- [Software Development](https://derekverbrugge.com/software-development.html): Programming, tests, WordPress and open-source contributions.
+- [Portfolio | Derek Verbrugge](https://derekverbrugge.com/portfolio.html)
+- [DerekVerbrugge.com Interior Painting](https://derekverbrugge.com/software-and-digital-assets.html)
+- [Software Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/software-development.html)
+- [Web Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/web-development.html)
 
 [Full text](https://derekverbrugge.com/llms-full.txt)

@@ -188,14 +188,12 @@ A concept campaign website demonstrating visual identity, purposeful calls to ac
 HTML · CSS · JavaScript View project
 More work
 Web development portfolio
-Graphic design
-Visual identities, digital interfaces, and carefully researched liveries. My work combines disciplined visual composition with technical detail.
+Design & marketing
+Visual identity, digital design, effective messaging, campaign strategy, and measurement work together to connect creative work with business objectives.
 Railway graphic design
 OnTheWrongTrack.com
 Original locomotive liveries and railway graphics showcased through a responsive website with a searchable Creators Club design gallery. Visit website Explore designs
 View my Figma work
-Digital marketing
-Clear messaging, targeted campaigns, search visibility, and practical measurement help connect design and development to business objectives.
 Search visibility
 SEO-friendly architecture, metadata, structured data, sitemap and robots configuration.
 Campaign strategy
@@ -300,10 +298,8 @@ Portfolio.
 Explore design, development, marketing and artistic work.
 Web development
 Website previews and code.
-Graphic design
-Visual systems, Figma and digital artwork.
-Digital marketing
-SEO, marketing design and analytics.
+Design & marketing
+Visual systems, Figma, digital artwork, SEO, campaigns and analytics.
 Software development
 Code and technical projects.
 Fine art

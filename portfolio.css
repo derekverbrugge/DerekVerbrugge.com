@@ -118,3 +118,8 @@ a.specialty:hover{border-color:var(--orange)}
 .additional-specialties{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:760px){.combined-work .work-heading,.work-subhead,.marketing-credentials{grid-template-columns:1fr;gap:12px}.work-subsection{margin-top:40px;padding-top:28px;scroll-margin-top:132px}.combined-work{scroll-margin-top:132px}}
 @media(max-width:690px){.additional-specialties{grid-template-columns:1fr}}
+
+/* One combined design and marketing subsection, with backwards-compatible anchor links. */
+.work-anchor{display:block;height:0;scroll-margin-top:110px;overflow:hidden}
+.design-marketing .specialties{margin-top:28px}
+@media(max-width:760px){.work-anchor{scroll-margin-top:132px}.design-marketing .specialties{margin-top:22px}}

@@ -238,14 +238,6 @@ Business website
 SiteGauge.net
 A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
 HTML · CSS · JavaScript · Google Apps Script View project
-Editorial website
-MogulWorks.co
-A distinctive editorial website exploring Boston & Maine steam locomotives, with technical diagrams, readable typography, and a responsive information hierarchy.
-HTML · CSS · JavaScript View project
-Template collection
-One-page Website Templates
-A reusable front-end template collection featuring separate shared navigation components and responsive layouts.
-HTML · CSS · JavaScript View project
 Campaign website template
 Gold Smith
 A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
@@ -433,7 +425,7 @@ Source: https://derekverbrugge.com/web-development.html
 
 Home / Portfolio
 Web development.
-Responsive websites and front-end experiences, from business landing pages and editorial projects to reusable website templates.
+Responsive websites and front-end experiences, from professional and business websites to reusable campaign designs.
 Selected projects
 Desktop and mobile previews are static, non-interactive renders of the original project source. Open a project to explore its full website.
 Professional portfolio
@@ -444,14 +436,6 @@ Business website
 SiteGauge.net
 A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
 HTML · CSS · JavaScript · Google Apps Script Visit website Source code
-Editorial website
-MogulWorks.co
-A distinctive editorial website exploring Boston & Maine steam locomotives, with technical diagrams, readable typography, and a responsive information hierarchy.
-HTML · CSS · JavaScript Visit website Source code
-Template collection
-One-page Website Templates
-A reusable front-end template collection featuring separate shared navigation components and responsive layouts.
-HTML · CSS · JavaScript Open template Source code
 Campaign website template
 Gold Smith
 A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.

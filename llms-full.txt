@@ -240,12 +240,12 @@ SiteGauge.net
 A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
 HTML · CSS · JavaScript · Google Apps Script View project
 Campaign website template
-Gold Smith
-A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
-HTML · CSS · JavaScript View project
-Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
+HTML · CSS · JavaScript View project
+Campaign website template
+Gold Smith
+A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
 HTML · CSS · JavaScript View project
 More work
 Web development portfolio
@@ -434,12 +434,12 @@ SiteGauge.net
 A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
 HTML · CSS · JavaScript · Google Apps Script Visit website Source code
 Campaign website template
-Gold Smith
-A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
-HTML · CSS · JavaScript Open template Source code
-Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
+HTML · CSS · JavaScript Open template Source code
+Campaign website template
+Gold Smith
+A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
 HTML · CSS · JavaScript Open template Source code
 Also in development
 TreadOnMeBaby.com — e-commerce storefront development, payment integration, and fulfillment workflows. The storefront relies on live product data and is not included in the static preview gallery.

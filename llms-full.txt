@@ -180,14 +180,14 @@ Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
 HTML · CSS · JavaScript Open template
-Campaign website
-Derek4NH
-A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
-HTML · CSS · JavaScript Visit website
 Business website
 SiteGauge.net
 A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
 HTML · CSS · JavaScript · Google Apps Script Visit website
+Campaign website
+Derek4NH
+A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
+HTML · CSS · JavaScript Visit website
 More work
 Design & marketing
 Visual identity, digital design, effective messaging, campaign strategy, and measurement work together to connect creative work with business objectives.
@@ -389,11 +389,11 @@ Campaign website template
 Vision Campaign
 A distinct campaign template exploring campaign typography, message hierarchy, and an adaptable visual system.
 HTML · CSS · JavaScript Open template Source code
-Campaign website
-Derek4NH
-A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
-HTML · CSS · JavaScript Visit website
 Business website
 SiteGauge.net
 A review management and reputation-audit website with a responsive landing page, clear service messaging, and inquiry flow.
 HTML · CSS · JavaScript · Google Apps Script Visit website Source code
+Campaign website
+Derek4NH
+A responsive campaign website featuring a custom visual identity, issue-page navigation, responsive portrait treatments, and accessible page layouts.
+HTML · CSS · JavaScript Visit website

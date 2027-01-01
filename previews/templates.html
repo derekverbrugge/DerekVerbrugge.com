@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' https://derekverbrugge.com https://www.derekverbrugge.com data:; font-src 'none'; form-action 'none'; base-uri 'none'"><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Templates</title>
+    
+    
+    
+    
+    
+  <style>/* ─── Reset & base ─────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy:       #1B2A4A;
+  --navy-dark:  #111D35;
+  --red:        #B22234;
+  --red-dark:   #8B1A28;
+  --cream:      #F5F1EB;
+  --cream-dark: #EDE8E0;
+  --white:      #FFFFFF;
+  --ink:        #1A1A2E;
+  --ink-mid:    #3D3D55;
+  --ink-light:  #6B6B85;
+  --border:     rgba(27, 42, 74, 0.12);
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body:    'Outfit', system-ui, sans-serif;
+
+  --radius-card: 10px;
+  --shadow-card: 0 2px 12px rgba(27,42,74,0.09), 0 1px 3px rgba(27,42,74,0.06);
+  --shadow-card-hover: 0 8px 28px rgba(27,42,74,0.15), 0 2px 6px rgba(27,42,74,0.08);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── Header ────────────────────────────────────────────────── */
+.site-header {
+  background-color: var(--navy);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 3px solid var(--red);
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  transition: opacity 0.15s;
+}
+.header-logo:hover { opacity: 0.85; }
+
+.header-nav { display: flex; align-items: center; gap: 8px; }
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255,255,255,0.82);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.18);
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.nav-link:hover {
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  border-color: rgba(255,255,255,0.35);
+}
+
+/* ─── Main ──────────────────────────────────────────────────── */
+.main-content {
+  flex: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 24px 80px;
+}
+
+/* ─── Hero ──────────────────────────────────────────────────── */
+.hero {
+  padding: 72px 0 56px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 56px;
+}
+
+.hero-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--navy);
+  letter-spacing: -0.025em;
+  margin-bottom: 20px;
+}
+
+.hero-body {
+  font-size: 1.075rem;
+  color: var(--ink-mid);
+  max-width: 520px;
+  line-height: 1.7;
+}
+
+/* ─── Cards ─────────────────────────────────────────────────── */
+.cards-section {}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 28px 24px 24px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--navy), var(--red));
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: rgba(27,42,74,0.22);
+}
+.card:hover::before { opacity: 1; }
+
+.card:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+.card-icon {
+  font-size: 1.6rem;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.card-desc {
+  font-size: 0.875rem;
+  color: var(--ink-mid);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.card-tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--red);
+  padding: 3px 8px;
+  background: rgba(178,34,52,0.07);
+  border-radius: 4px;
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+/* Hidden second row */
+.card-hidden {
+  display: none;
+}
+
+.card-hidden.visible {
+  display: flex;
+  animation: fadeSlideIn 0.28s ease both;
+}
+
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ─── More button ───────────────────────────────────────────── */
+.more-row {
+  display: flex;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+.more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--navy);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+.more-btn:hover { background: var(--navy-dark); transform: translateY(-1px); }
+.more-btn:active { transform: translateY(0); }
+.more-btn:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+
+.more-btn-arrow {
+  transition: transform 0.25s;
+}
+.more-btn[aria-expanded="true"] .more-btn-arrow {
+  transform: rotate(180deg);
+}
+
+/* ─── Footer ────────────────────────────────────────────────── */
+.site-footer {
+  background-color: var(--red);
+  color: rgba(255,255,255,0.92);
+  border-top: 3px solid var(--red-dark);
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px 32px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  gap: 16px 40px;
+  align-items: start;
+}
+
+.footer-brand { grid-column: 1; }
+
+.footer-logo-text {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.footer-tagline {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.65);
+  font-style: italic;
+}
+
+.footer-links {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: right;
+}
+
+.footer-link {
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: color 0.15s;
+}
+.footer-link:hover { color: #fff; text-decoration: underline; }
+
+.footer-copy {
+  grid-column: 1 / -1;
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.5);
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+/* ─── Responsive ────────────────────────────────────────────── */
+@media (max-width: 800px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .header-inner { padding: 0 16px; }
+  .main-content { padding: 0 16px 60px; }
+
+  .hero { padding: 48px 0 40px; margin-bottom: 40px; }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    padding: 32px 16px 24px;
+  }
+  .footer-links { text-align: left; flex-direction: row; flex-wrap: wrap; gap: 12px; }
+}
+
+/* ─── Scrollbar polish ──────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(27,42,74,0.25); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(27,42,74,0.4); }
+
+/* Match the browser's bottom overscroll area to the final footer section. */
+html { background-color: var(--red); }
+
+/* Extend the red footer background through mobile browser overscroll. */
+body { background-color: var(--red); }
+main { background-color: var(--cream); }
+.site-footer { padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+
+/* Center the developer credit independently of footer grid layout. */
+.site-footer > .template-credit { display: block; width: 100%; max-width: none; margin: .75rem auto 0; padding: 0 1rem 3.5rem; text-align: center; box-sizing: border-box; }
+.site-footer > .template-credit a { display: inline-block; text-decoration: none; }
+
+/* Full-width centered footer attribution on mobile and desktop. */
+.site-footer > p.template-credit { display:block !important; position:relative; left:auto; right:auto; width:100% !important; max-width:none !important; margin:0.75rem 0 0 !important; padding:0 16px 56px !important; box-sizing:border-box; text-align:center !important; }
+.site-footer > p.template-credit > a { display:inline !important; text-decoration:none !important; }
+
+a,a:visited,a:hover,a:active,a:focus{text-decoration:none!important}body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}#site-footer{margin-top:auto}
+</style><meta name="robots" content="noindex,nofollow"><style>html{scrollbar-width:none}html::-webkit-scrollbar{display:none}body{overflow-x:hidden!important}*{animation:none!important;transition:none!important}</style></head>
+  <body>
+    <div id="site-header"><header class="site-header">
+  <div class="header-inner">
+    <a class="header-logo" href="https://derekverbrugge.github.io/OnePageWebsiteTemplates/" tabindex="-1">
+      <svg width="22" height="22" viewbox="0 0 22 22" fill="none" aria-hidden="true">
+        <rect x="1" y="1" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.75"></rect>
+        <path d="M6 11h10M11 6v10" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"></path>
+      </svg>
+      <span>One-page Templates</span>
+    </a>
+    <nav class="header-nav" aria-label="Site navigation">
+      <a href="https://github.com/derekverbrugge" target="_blank" rel="noopener" class="nav-link" tabindex="-1">
+        <svg width="18" height="18" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+        </svg>
+        GitHub
+      </a>
+    </nav>
+  </div>
+</header>
+</div>
+
+    <main class="main-content">
+      <section class="hero">
+        <p class="hero-eyebrow">One-page</p>
+        <h1 class="hero-title">Starter Templates</h1>
+        <p class="hero-body">
+          Mobile-responsive one-page project starters — fork, clone, and build. No PHP, just simple JavaScript, HTML, and CSS. 
+          Every template has a demo link in the README and is published with GitHub Pages.
+        </p>
+      </section>
+
+      <section class="cards-section">
+        <div class="cards-grid" id="cards-grid">
+
+          <!-- Row 1 — always visible -->
+          <a class="card" href="https://github.com/derekverbrugge/HeaderAndFooterTemplate" target="_blank" rel="noopener" tabindex="-1">
+            <h2 class="card-title">Header and Footer Template</h2>
+            <p class="card-desc">Developed with ChatGPT.</p>
+            <span class="card-tag">Commented</span>
+          </a>
+
+          <a class="card" href="https://github.com/derekverbrugge/VisionCampaignTemplate" target="_blank" rel="noopener" tabindex="-1">
+            <h2 class="card-title">Vision Campaign Template</h2>
+            <p class="card-desc">Developed with ChatGPT.</p>
+            <span class="card-tag">Dark, Lightbeam</span>
+          </a>
+
+          <a class="card" href="https://github.com/derekverbrugge/PurpleCampaignTemplate" target="_blank" rel="noopener" tabindex="-1">
+            <h2 class="card-title">Purple Campaign Template</h2>
+            <p class="card-desc">Developed with ChatGPT.</p>
+            <span class="card-tag">Light, Purple, Yellow</span>
+          </a>
+
+          <!-- Row 2 — hidden until "More" is clicked -->
+          <a class="card card-hidden" href="https://github.com/derekverbrugge/GoldSmithTemplate" target="_blank" rel="noopener" tabindex="-1">
+            <h2 class="card-title">Gold Smith Template</h2>
+            <p class="card-desc">Developed with ChatGPT.</p>
+            <span class="card-tag">Dark, Green, Orange</span>
+          </a>
+          
+          <a class="card card-hidden" href="https://github.com/derekverbrugge/MotoristTemplate" target="_blank" rel="noopener" tabindex="-1">
+            <h2 class="card-title">Motorist Template</h2>
+            <p class="card-desc">Developed with ChatGPT.</p>
+            <span class="card-tag">Dark, Yellow</span>
+          </a>
+
+          <!--<a class="card card-hidden" href="https://github.com/derekverbrugge/" target="_blank" rel="noopener">
+            <h2 class="card-title">Next Card</h2>
+            <p class="card-desc"></p>
+            <span class="card-tag"></span>
+          </a>-->
+
+        </div>
+
+        <div class="more-row">
+          <button class="more-btn" id="more-btn" aria-expanded="false">
+            <span class="more-btn-label">Show More Templates</span>
+            <svg class="more-btn-arrow" width="16" height="16" viewbox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"><footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-logo-text">One-page Templates</span>
+      <p class="footer-tagline">The template for this page was made using Figma Make.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/derekverbrugge" target="_blank" rel="noopener" class="footer-link" tabindex="-1">GitHub Profile</a>
+      <a href="https://github.com/derekverbrugge?tab=repositories" target="_blank" rel="noopener" class="footer-link" tabindex="-1">All Repositories</a>
+    </div>
+    <p class="footer-copy">© <span id="footer-year"></span> Derek Verbrugge.</p>
+  </div>
+  <div class="template-credit" style="display:block;clear:both;width:100%;max-width:none;box-sizing:border-box;margin:0 auto;padding:12px 16px 56px;text-align:center;font-size:0.75rem;opacity:0.7"><a href="https://www.DerekVerbrugge.com" style="color:inherit;text-decoration:none" tabindex="-1">Designed by Derek Verbrugge</a></div>
+</footer>
+</div>
+
+  </body>
+</html>

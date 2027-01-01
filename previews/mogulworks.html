@@ -1,0 +1,1839 @@
+<!doctype html>
+<html lang="en">
+<head>
+    
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' https://derekverbrugge.com https://www.derekverbrugge.com data:; font-src 'none'; form-action 'none'; base-uri 'none'"><meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="MogulWorks.co — Boston &amp; Maine Moguls, New England railroad history, and the craft of steam.">
+
+  <title>MogulWorks.co | Boston &amp; Maine Moguls</title>
+
+  
+<style>:root {
+
+  --maroon: #651c2b;
+  --maroon-dark: #351019;
+  --maroon-light: #82283a;
+
+  --gold: #d4a63a;
+  --gold-light: #efd078;
+
+  --cream: #f3ead7;
+
+  --black: #171112;
+  --background: #24191b;
+  --surface: #302225;
+
+  --text: #f4ecdf;
+  --muted: #b9aca0;
+
+  --border: rgba(212, 166, 58, 0.28);
+
+  --max-width: 1120px;
+
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+
+body {
+
+  margin: 0;
+
+  background: var(--background);
+
+  color: var(--text);
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 17px;
+
+  line-height: 1.7;
+
+}
+
+
+a {
+
+  color: inherit;
+
+  text-decoration: none;
+
+}
+
+
+.container {
+
+  width:
+    min(
+      var(--max-width),
+      calc(100% - 40px)
+    );
+
+  margin-inline: auto;
+
+}
+
+
+/* HEADER */
+
+.site-header {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 100;
+
+  background:
+    rgba(53, 16, 25, .97);
+
+  border-bottom:
+    1px solid var(--border);
+
+  backdrop-filter:
+    blur(10px);
+
+}
+
+
+.nav-container {
+
+  min-height: 78px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+}
+
+
+.logo {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+}
+
+
+.logo-mark {
+
+  width: 43px;
+
+  height: 43px;
+
+  display: grid;
+
+  place-items: center;
+
+  background: var(--gold);
+
+  color: var(--maroon-dark);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 23px;
+
+  font-weight: bold;
+
+}
+
+
+.logo-name {
+
+  color: var(--cream);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 19px;
+
+  font-weight: bold;
+
+  letter-spacing: -.03em;
+
+}
+
+
+.logo-name span {
+
+  color: var(--gold);
+
+}
+
+
+.main-nav {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 30px;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 11px;
+
+  font-weight: bold;
+
+  letter-spacing: .1em;
+
+  text-transform: uppercase;
+
+}
+
+
+.main-nav a {
+
+  color: #d6cbbd;
+
+}
+
+
+.main-nav a:hover {
+
+  color: var(--gold-light);
+
+}
+
+
+.menu-toggle {
+
+  display: none;
+
+  width: 42px;
+
+  height: 42px;
+
+  border: 1px solid var(--border);
+
+  background: transparent;
+
+}
+
+
+.menu-toggle span {
+
+  display: block;
+
+  height: 2px;
+
+  margin: 5px;
+
+  background: var(--gold);
+
+}
+
+
+/* TYPOGRAPHY */
+
+h1,
+h2,
+h3 {
+
+  margin-top: 0;
+
+  font-weight: 400;
+
+  line-height: 1.1;
+
+}
+
+
+h1 {
+
+  margin-bottom: 28px;
+
+  font-size:
+    clamp(
+      3.5rem,
+      8vw,
+      7rem
+    );
+
+  letter-spacing:
+    -.06em;
+
+}
+
+
+h1 span {
+
+  display: block;
+
+  color: var(--gold);
+
+}
+
+
+h2 {
+
+  margin-bottom: 22px;
+
+  font-size:
+    clamp(
+      2.3rem,
+      5vw,
+      4rem
+    );
+
+  letter-spacing:
+    -.04em;
+
+}
+
+
+h3 {
+
+  margin-bottom: 12px;
+
+  color: var(--gold-light);
+
+  font-size: 1.45rem;
+
+}
+
+
+.eyebrow {
+
+  margin-bottom: 18px;
+
+  color: var(--gold);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 10px;
+
+  font-weight: bold;
+
+  letter-spacing: .22em;
+
+}
+
+
+/* BUTTONS */
+
+.button {
+
+  display: inline-block;
+
+  padding:
+    12px 23px;
+
+  border:
+    1px solid var(--gold);
+
+  background:
+    var(--gold);
+
+  color:
+    var(--maroon-dark);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 10px;
+
+  font-weight: bold;
+
+  letter-spacing: .1em;
+
+  text-transform: uppercase;
+
+}
+
+
+.button:hover {
+
+  background:
+    var(--gold-light);
+
+}
+
+
+.button.secondary {
+
+  background:
+    transparent;
+
+  color:
+    var(--gold);
+
+}
+
+
+.button.secondary:hover {
+
+  background:
+    var(--gold);
+
+  color:
+    var(--maroon-dark);
+
+}
+
+
+/* HERO */
+
+.hero {
+
+  position: relative;
+
+  overflow: hidden;
+
+  padding:
+    145px 0;
+
+  background:
+
+    linear-gradient(
+      110deg,
+      var(--maroon-dark),
+      var(--maroon)
+    );
+
+}
+
+
+.hero::before {
+
+  content: "";
+
+  position: absolute;
+
+  right: -200px;
+
+  top: -250px;
+
+  width: 650px;
+
+  height: 650px;
+
+  border:
+    1px solid
+    rgba(212,166,58,.15);
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 60px rgba(212,166,58,.025),
+    0 0 0 120px rgba(212,166,58,.02);
+
+}
+
+
+.hero-inner {
+
+  position: relative;
+
+  z-index: 1;
+
+  display: grid;
+
+  grid-template-columns:
+    1.3fr .7fr;
+
+  gap: 80px;
+
+  align-items: center;
+
+}
+
+
+.hero-description {
+
+  max-width: 650px;
+
+  margin-bottom: 35px;
+
+  color:
+    #d4c8ba;
+
+  font-size:
+    1.15rem;
+
+}
+
+
+.hero-actions {
+
+  display: flex;
+
+  gap: 12px;
+
+  flex-wrap: wrap;
+
+}
+
+
+/* SPECIFICATION PANEL */
+
+.hero-spec {
+
+  padding: 30px;
+
+  border:
+    1px solid var(--border);
+
+  background:
+    rgba(23,17,18,.45);
+
+}
+
+
+.spec-header {
+
+  color: var(--gold);
+
+  font-family: Arial, sans-serif;
+
+  font-size: 10px;
+
+  font-weight: bold;
+
+  letter-spacing: .2em;
+
+}
+
+
+.wheel-arrangement {
+
+  margin-top: 35px;
+
+  color: var(--cream);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 5rem;
+
+  line-height: 1;
+
+}
+
+
+.spec-name {
+
+  margin-top: 8px;
+
+  color: var(--gold-light);
+
+  font-family: Arial, sans-serif;
+
+  font-size: 11px;
+
+  font-weight: bold;
+
+  letter-spacing: .25em;
+
+}
+
+
+.spec-rule {
+
+  height: 1px;
+
+  margin: 25px 0;
+
+  background:
+    var(--border);
+
+}
+
+
+.spec-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 12px;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 10px;
+
+}
+
+
+.spec-grid span {
+
+  color: var(--muted);
+
+}
+
+
+.spec-grid strong {
+
+  color: var(--cream);
+
+}
+
+
+/* SECTIONS */
+
+.section {
+
+  padding:
+    105px 0;
+
+}
+
+
+.intro {
+
+  background:
+    var(--cream);
+
+  color:
+    var(--maroon-dark);
+
+}
+
+
+.intro-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 90px;
+
+}
+
+
+.intro .eyebrow {
+
+  color:
+    var(--maroon);
+
+}
+
+
+.intro-copy p {
+
+  color:
+    #59494c;
+
+}
+
+
+.intro-copy p:last-child {
+
+  margin-bottom: 0;
+
+}
+
+
+/* HISTORY */
+
+.section-heading {
+
+  max-width: 700px;
+
+  margin-bottom: 50px;
+
+}
+
+
+.section-heading > p:last-child {
+
+  color:
+    var(--muted);
+
+}
+
+
+.cards {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3,1fr);
+
+  gap: 20px;
+
+}
+
+
+.card {
+
+  padding: 32px;
+
+  border:
+    1px solid var(--border);
+
+  border-top:
+    3px solid var(--gold);
+
+  background:
+    var(--surface);
+
+}
+
+
+.card-number {
+
+  margin-bottom: 30px;
+
+  color:
+    var(--gold);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 10px;
+
+  font-weight: bold;
+
+  letter-spacing: .15em;
+
+}
+
+
+.card p {
+
+  margin-bottom: 0;
+
+  color:
+    var(--muted);
+
+  font-size: 15px;
+
+}
+
+
+/* QUOTE */
+
+.quote-section {
+
+  padding:
+    100px 0;
+
+  text-align:
+    center;
+
+  background:
+    var(--maroon);
+
+}
+
+
+blockquote {
+
+  max-width: 850px;
+
+  margin:
+    0 auto 25px;
+
+  color:
+    var(--gold-light);
+
+  font-size:
+    clamp(
+      2rem,
+      5vw,
+      4rem
+    );
+
+  line-height:
+    1.2;
+
+  letter-spacing:
+    -.04em;
+
+}
+
+
+.quote-section p {
+
+  margin: 0;
+
+  color:
+    rgba(255,255,255,.5);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 10px;
+
+  font-weight: bold;
+
+  letter-spacing: .25em;
+
+}
+
+
+/* 1455 */
+
+.locomotive {
+
+  background:
+    var(--surface);
+
+}
+
+
+.locomotive-grid {
+
+  display: grid;
+
+  grid-template-columns:
+    .75fr 1.25fr;
+
+  align-items:
+    center;
+
+  gap: 85px;
+
+}
+
+
+.number-plate {
+
+  min-height:
+    350px;
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  background:
+    var(--maroon);
+
+  border:
+    1px solid var(--gold);
+
+  text-align:
+    center;
+
+}
+
+
+.number-plate span {
+
+  color:
+    var(--gold-light);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 10px;
+
+  font-weight: bold;
+
+  letter-spacing: .2em;
+
+}
+
+
+.number-plate strong {
+
+  color:
+    var(--gold);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size:
+    clamp(5rem,10vw,9rem);
+
+  font-weight: 400;
+
+  line-height: 1;
+
+}
+
+
+.number-plate small {
+
+  margin-top: 15px;
+
+  color:
+    #b9aaa0;
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 8px;
+
+  letter-spacing: .15em;
+
+}
+
+
+.locomotive-copy p {
+
+  color:
+    var(--muted);
+
+}
+
+
+.text-link {
+
+  display: inline-block;
+
+  margin-top: 10px;
+
+  color:
+    var(--gold-light);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 10px;
+
+  font-weight: bold;
+
+  letter-spacing: .08em;
+
+  text-transform: uppercase;
+
+}
+
+
+/* TIMELINE */
+
+.timeline {
+
+  background:
+    var(--cream);
+
+  color:
+    var(--maroon-dark);
+
+}
+
+
+.timeline .eyebrow {
+
+  color:
+    var(--maroon);
+
+}
+
+
+.timeline-row {
+
+  display: grid;
+
+  grid-template-columns:
+    130px 20px 1fr;
+
+  gap: 20px;
+
+  align-items: center;
+
+  padding: 25px 0;
+
+  border-top:
+    1px solid
+    rgba(101,28,43,.2);
+
+}
+
+
+.timeline-row strong {
+
+  color:
+    var(--maroon);
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 11px;
+
+  letter-spacing: .1em;
+
+  text-transform: uppercase;
+
+}
+
+
+.timeline-row span {
+
+  width: 8px;
+
+  height: 8px;
+
+  border-radius: 50%;
+
+  background:
+    var(--gold);
+
+}
+
+
+.timeline-row p {
+
+  margin: 0;
+
+  color:
+    #59494c;
+
+}
+
+
+/* ABOUT */
+
+.about {
+
+  text-align:
+    center;
+
+  background:
+    var(--maroon-dark);
+
+}
+
+
+.about-box {
+
+  max-width: 700px;
+
+}
+
+
+.about-box > p:not(.eyebrow) {
+
+  margin-bottom: 35px;
+
+  color:
+    #cbbdb0;
+
+}
+
+
+/* FOOTER */
+
+.site-footer {
+
+  padding:
+    55px 0 25px;
+
+  background:
+    var(--black);
+
+  border-top:
+    1px solid var(--border);
+
+}
+
+
+.footer-main {
+
+  display: flex;
+
+  justify-content:
+    space-between;
+
+  gap: 50px;
+
+}
+
+
+.footer-main p {
+
+  max-width: 450px;
+
+  margin-top: 20px;
+
+  color:
+    #83766f;
+
+  font-size: 13px;
+
+}
+
+
+.footer-links {
+
+  display: flex;
+
+  gap: 25px;
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 10px;
+
+  font-weight: bold;
+
+  letter-spacing: .08em;
+
+  text-transform: uppercase;
+
+}
+
+
+.footer-links a {
+
+  color:
+    #988c84;
+
+}
+
+
+.footer-links a:hover {
+
+  color:
+    var(--gold);
+
+}
+
+
+.footer-bottom {
+
+  display: flex;
+
+  justify-content:
+    space-between;
+
+  gap: 15px;
+
+  margin-top: 45px;
+
+  padding-top: 20px;
+
+  border-top:
+    1px solid
+    rgba(212,166,58,.15);
+
+  color:
+    #5f5652;
+
+  font-family:
+    Arial,
+    sans-serif;
+
+  font-size: 9px;
+
+  letter-spacing: .08em;
+
+  text-transform: uppercase;
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .container {
+
+    width:
+      calc(100% - 32px);
+
+  }
+
+
+  .nav-container {
+
+    min-height: 68px;
+
+  }
+
+
+  .menu-toggle {
+
+    display: block;
+
+  }
+
+
+  .main-nav {
+
+    display: none;
+
+    position: absolute;
+
+    top: 68px;
+
+    left: 0;
+
+    right: 0;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 0;
+
+    padding: 10px 16px 18px;
+
+    background:
+      var(--maroon-dark);
+
+    border-bottom:
+      1px solid var(--border);
+
+  }
+
+
+  .main-nav.is-open {
+
+    display: flex;
+
+  }
+
+
+  .main-nav a {
+
+    padding: 13px 0;
+
+    border-bottom:
+      1px solid
+      rgba(212,166,58,.15);
+
+  }
+
+
+  .hero {
+
+    padding:
+      90px 0;
+
+  }
+
+
+  .hero-inner {
+
+    grid-template-columns:
+      1fr;
+
+    gap: 55px;
+
+  }
+
+
+  .hero-spec {
+
+    max-width: 450px;
+
+  }
+
+
+  .section {
+
+    padding:
+      75px 0;
+
+  }
+
+
+  .intro-grid {
+
+    grid-template-columns:
+      1fr;
+
+    gap: 25px;
+
+  }
+
+
+  .cards {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .locomotive-grid {
+
+    grid-template-columns:
+      1fr;
+
+    gap: 40px;
+
+  }
+
+
+  .number-plate {
+
+    min-height:
+      250px;
+
+  }
+
+
+  .timeline-row {
+
+    grid-template-columns:
+      80px 15px 1fr;
+
+    gap: 12px;
+
+  }
+
+
+  .footer-main {
+
+    flex-direction:
+      column;
+
+  }
+
+
+  .footer-links {
+
+    flex-wrap:
+      wrap;
+
+  }
+
+
+  .footer-bottom {
+
+    flex-direction:
+      column;
+
+    gap: 5px;
+
+  }
+
+}
+
+a,a:visited,a:hover,a:active,a:focus{text-decoration:none!important}body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}#site-footer{margin-top:auto;background:var(--black)}
+</style><meta name="robots" content="noindex,nofollow"><style>html{scrollbar-width:none}html::-webkit-scrollbar{display:none}body{overflow-x:hidden!important}*{animation:none!important;transition:none!important}</style></head>
+
+<body>
+
+  <div id="site-header"><header class="site-header">
+  <div class="container nav-container">
+
+    <a href="index.html#top" class="logo" tabindex="-1">
+
+      <span class="logo-mark">
+        M
+      </span>
+
+      <span class="logo-name">
+        MogulWorks<span>.co</span>
+      </span>
+
+    </a>
+
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+
+    <nav class="main-nav" id="main-nav">
+
+      <a href="index.html" tabindex="-1">Home</a>
+
+      <a href="#history" tabindex="-1">History</a>
+
+      <a href="#1455" tabindex="-1">No. 1455</a>
+
+      <a href="#about" tabindex="-1">About</a>
+
+    </nav>
+
+  </div>
+
+</header>
+</div>
+
+  <main>
+
+    <section class="hero">
+
+      <div class="hero-inner container">
+
+        <div class="hero-copy">
+
+          <p class="eyebrow">MOGULWORKS.CO</p>
+
+          <h1>
+            Built for
+            <span>New England.</span>
+          </h1>
+
+          <p class="hero-description">
+            The history, engineering, and character of the
+            Boston &amp; Maine Railroad's Mogul locomotives.
+          </p>
+
+          <div class="hero-actions">
+
+            <a href="#history" class="button" tabindex="-1">
+              Explore the history
+            </a>
+
+            <a href="#1455" class="button secondary" tabindex="-1">
+              B&amp;M 1455
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="hero-spec">
+
+          <div class="spec-header">
+            BOSTON &amp; MAINE
+          </div>
+
+          <div class="wheel-arrangement">
+            2-6-0
+          </div>
+
+          <div class="spec-name">
+            MOGUL
+          </div>
+
+          <div class="spec-rule"></div>
+
+          <div class="spec-grid">
+
+            <span>TYPE</span>
+            <strong>STEAM</strong>
+
+            <span>DRIVERS</span>
+            <strong>6</strong>
+
+            <span>ERA</span>
+            <strong>1900s</strong>
+
+            <span>RAILROAD</span>
+            <strong>B&amp;M</strong>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="intro section">
+
+      <div class="container intro-grid">
+
+        <div>
+
+          <p class="eyebrow">THE MOGUL</p>
+
+          <h2>
+            A simple wheel arrangement
+            with a long history.
+          </h2>
+
+        </div>
+
+        <div class="intro-copy">
+
+          <p>
+            A Mogul is a steam locomotive with a 2-6-0
+            wheel arrangement: two leading wheels followed
+            by six coupled driving wheels.
+          </p>
+
+          <p>
+            The arrangement gave railroads a useful
+            combination of flexibility and adhesion.
+            For the Boston &amp; Maine, Moguls became part
+            of the everyday machinery of New England
+            railroading.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="history section" id="history">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">BOSTON &amp; MAINE</p>
+
+          <h2>
+            The B-15 class
+          </h2>
+
+          <p>
+            A turn-of-the-century New England workhorse.
+          </p>
+
+        </div>
+
+
+        <div class="cards">
+
+          <article class="card">
+
+            <div class="card-number">
+              01
+            </div>
+
+            <h3>
+              1903
+            </h3>
+
+            <p>
+              Boston &amp; Maine began receiving its B-15
+              Moguls during the first years of the
+              twentieth century.
+            </p>
+
+          </article>
+
+
+          <article class="card">
+
+            <div class="card-number">
+              02
+            </div>
+
+            <h3>
+              Manchester
+            </h3>
+
+            <p>
+              American Locomotive Company's Manchester,
+              New Hampshire works built Boston &amp; Maine
+              locomotives including No. 1455.
+            </p>
+
+          </article>
+
+
+          <article class="card">
+
+            <div class="card-number">
+              03
+            </div>
+
+            <h3>
+              New England
+            </h3>
+
+            <p>
+              B&amp;M Moguls worked across a railroad that
+              connected industrial cities, mill towns,
+              branch lines, and northern New England.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="quote-section">
+
+      <div class="container">
+
+        <blockquote>
+          "Two leading wheels.
+          Six drivers.
+          One unmistakable New England machine."
+        </blockquote>
+
+        <p>
+          MOGULWORKS.CO
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <section class="locomotive section" id="1455">
+
+      <div class="container locomotive-grid">
+
+        <div class="number-plate">
+
+          <span>BOSTON &amp; MAINE</span>
+
+          <strong>1455</strong>
+
+          <small>
+            ALCO — MANCHESTER, N.H.
+          </small>
+
+        </div>
+
+
+        <div class="locomotive-copy">
+
+          <p class="eyebrow">
+            PRESERVED HISTORY
+          </p>
+
+          <h2>
+            No. 1455
+          </h2>
+
+          <p>
+            Boston &amp; Maine No. 1455 was built by the
+            American Locomotive Company at its Manchester,
+            New Hampshire works in 1907.
+          </p>
+
+          <p>
+            The locomotive represents a direct connection
+            between B&amp;M's steam-era operations and the
+            industrial history of New Hampshire.
+          </p>
+
+          <p>
+            After its railroad career, 1455 passed through
+            preservation collections and ultimately became
+            part of the Danbury Railway Museum collection.
+          </p>
+
+          <a class="text-link" href="https://www.danburyrail.org/locomotives" target="_blank" rel="noopener" tabindex="-1">
+            Visit the Danbury Railway Museum →
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="timeline section">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">
+            TIMELINE
+          </p>
+
+          <h2>
+            A century of history.
+          </h2>
+
+        </div>
+
+
+        <div class="timeline">
+
+          <div class="timeline-row">
+
+            <strong>1903</strong>
+
+            <span></span>
+
+            <p>
+              B&amp;M's B-15 Mogul era begins.
+            </p>
+
+          </div>
+
+
+          <div class="timeline-row">
+
+            <strong>1907</strong>
+
+            <span></span>
+
+            <p>
+              No. 1455 is constructed at
+              ALCO's Manchester works.
+            </p>
+
+          </div>
+
+
+          <div class="timeline-row">
+
+            <strong>1910s</strong>
+
+            <span></span>
+
+            <p>
+              B&amp;M Moguls continue working freight
+              and local assignments across the system.
+            </p>
+
+          </div>
+
+
+          <div class="timeline-row">
+
+            <strong>Steam Era</strong>
+
+            <span></span>
+
+            <p>
+              Dieselization gradually replaces
+              steam locomotives across the railroad.
+            </p>
+
+          </div>
+
+
+          <div class="timeline-row">
+
+            <strong>Today</strong>
+
+            <span></span>
+
+            <p>
+              Surviving locomotives preserve the
+              memory of New England's steam era.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="about section" id="about">
+
+      <div class="container about-box">
+
+        <p class="eyebrow">
+          ABOUT MOGULWORKS.CO
+        </p>
+
+        <h2>
+          Railroad history,
+          rebuilt for today.
+        </h2>
+
+        <p>
+          MogulWorks.co celebrates the locomotives,
+          railroads, workshops, engineers, and communities
+          that made New England railroading possible.
+        </p>
+
+        <a href="#history" class="button" tabindex="-1">
+          Explore MogulWorks
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <div id="site-footer"><!--footer-->
+<footer class="site-footer">
+
+  <div class="container footer-main">
+
+    <div>
+
+      <a href="#" class="logo" tabindex="-1">
+
+        <span class="logo-mark">
+          M
+        </span>
+
+        <span class="logo-name">
+          MogulWorks<span>.co</span>
+        </span>
+
+      </a>
+
+      <p>
+        Boston &amp; Maine steam, New England history,
+        and the machines that made it possible.
+      </p>
+
+    </div>
+
+
+    <div class="footer-links"><a href="index.html" tabindex="-1">Home</a>
+
+      <a href="#history" tabindex="-1">History</a>
+
+      <a href="#1455" tabindex="-1">No. 1455</a>
+
+      <a href="#about" tabindex="-1">About</a>
+
+    </div>
+
+  </div>
+
+
+  <div class="container footer-bottom">
+
+    <span>
+      © <span id="copyright-year"></span>
+      MogulWorks.co
+    </span>
+
+    <span>
+      New England Railroad History
+    </span>
+
+  </div>
+
+</footer>
+</div>
+
+  
+
+</body>
+</html>

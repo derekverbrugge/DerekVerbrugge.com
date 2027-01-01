@@ -8,7 +8,7 @@
 - [DerekVerbrugge.com Interior Painting](https://derekverbrugge.com/interior-painting.html)
 - [Portfolio | Derek Verbrugge](https://derekverbrugge.com/portfolio.html)
 - [DerekVerbrugge.com Interior Painting](https://derekverbrugge.com/software-and-digital-assets.html)
-- [Software Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/software-development.html): Haskell, Cardano smart contracts, ADA staking calculator, and other software projects.
+- [Software Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/software-development.html)
 - [Web Development Portfolio | Derek Verbrugge](https://derekverbrugge.com/web-development.html)
 
 [Full text](https://derekverbrugge.com/llms-full.txt)

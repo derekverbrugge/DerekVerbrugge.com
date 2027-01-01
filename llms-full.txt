@@ -405,4 +405,3 @@ Local service website
 Derek's Detailing
 A responsive automotive detailing website with custom branding, a service and pricing menu, and an interactive estimate calculator.
 HTML · CSS · JavaScript Visit website Source code
-Project: https://derekverbrugge.github.io/DereksDetailing/

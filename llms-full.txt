@@ -203,7 +203,7 @@ Google Analytics (GA4), Google Ads, and HubSpot Digital Marketing.
 More expertise.
 Explore the other areas where I combine creative and technical thinking.
 Software development
-Programming, automation, testing and open-source projects.
+Programming, automation, Haskell, Cardano blockchain, testing and open-source projects.
 Fine art
 Traditional pencil drawing and visual craftsmanship.
 My design
@@ -346,7 +346,7 @@ Source: https://derekverbrugge.com/software-development.html
 
 Home / Portfolio
 Software development.
-Programming, automation, technical experimentation, quality testing, and open-source software.
+Programming, automation, functional programming, blockchain experimentation, quality testing, and open-source software.
 Selected code repositories
 JavaScript data structures
 Programming and data structures.
@@ -354,6 +354,13 @@ Automated test case examples
 Testing and quality assurance examples.
 WordPress cookie plugin
 WordPress web development.
+Cryptocurrency & Haskell
+Haskell programming exercises
+Coursework examples in functional programming, including recursive lists, tokenization, pattern matching and currying.
+Cardano smart contract examples
+Haskell and Marlowe examples for escrow, swaps and bonds, collected from course material and official Marlowe examples.
+Cardano ADA staking calculator
+Python command-line tool for estimating staking rewards, compound growth and optional USD conversion under fixed-rate assumptions.
 FlightGear contribution
 Exterior reflectmaps, corrected model normals and liveries for an Embraer E-Jet project. View FlightGear project Explore all GitHub repositories
 

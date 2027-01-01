@@ -441,5 +441,3 @@ Campaign website template
 Gold Smith
 A concept campaign website demonstrating visual identity, purposeful calls to action, and responsive page composition.
 HTML · CSS · JavaScript Open template Source code
-Also in development
-TreadOnMeBaby.com — e-commerce storefront development, payment integration, and fulfillment workflows. The storefront relies on live product data and is not included in the static preview gallery.
